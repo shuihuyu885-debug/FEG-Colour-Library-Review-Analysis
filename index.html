@@ -26,6 +26,7 @@
       <button role="tab" id="tab-pairing" aria-controls="view-pairing" aria-selected="false" data-view="pairing">Colour Pairing Lab</button>
       <button role="tab" id="tab-semantic" aria-controls="view-semantic" aria-selected="false" data-view="semantic">Pairing Audit</button>
       <button role="tab" id="tab-v2" aria-controls="view-v2" aria-selected="false" data-view="v2">Foundation V2</button>
+      <button role="tab" id="tab-migration" aria-controls="view-migration" aria-selected="false" data-view="migration">Migration v3</button>
       <button role="tab" id="tab-audit" aria-controls="view-audit" aria-selected="false" data-view="audit">Audit &amp; Decisions <span class="count-pill" id="audit-count">0</span></button>
     </nav>
     <div class="print-controls">
@@ -199,6 +200,11 @@
   </section>
 
   <!-- View 4: Audit -->
+  <section class="view" id="view-migration" role="tabpanel" aria-labelledby="tab-migration" hidden>
+    <div class="main" id="mig-main"></div>
+    <aside class="drawer" id="mig-detail" aria-label="Variable detail" hidden></aside>
+  </section>
+
   <section class="view" id="view-audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
     <div class="main full">
       <div class="audit-layout">
@@ -284,7 +290,9 @@
   <script src="data/v2/proposals-impact.js"></script>
   <script src="data/foundation-v2.js"></script>
   <script src="discussions.js"></script>
+  <script src="data/migration-v3.js"></script>
   <script src="v2.js"></script>
+  <script src="migration.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

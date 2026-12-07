@@ -54,6 +54,27 @@ The V2 audit report is `reports/v2/NDS_Semantic_Pairing_Audit_V2.md`. The Figma 
 No legacy Sportsbook tokens and no GitHub snapshots are used.
 
 
+## Migration v3
+
+The **Migration v3** tab shows the UDS colour migration as handed off on 3 Dec 2026: every legacy Mooncake colour variable mapped to NDS, compared with the October delivery (the October Final mapping table of 11 Oct 2026 and the CDN `uds-mapper` `1dc73a7a75e7`). Switch **Fortuna, Casa or PSK** and **Dark or Light** at the top right of the tab.
+
+| Section | What it shows |
+|---|---|
+| Overview | Counts per v3 action, the fix list by owning team, the three rules behind most fixes, and the legacy variables that production declares empty in Casa and PSK Dark |
+| Mapping | All 188 legacy variables: October target, v3 target, and the legacy, October (Fortuna only) and v3 values for the selected brand and theme. Select a row for all six brand and theme values, the reason and the scoped overrides |
+| Scoped overrides | The 22 places where the global mapping stays but a component uses another token |
+| Fix list | All items of `DEV-FIXES.md`, filterable by owner |
+| Comparisons | Before and after images from the handoff |
+| Coverage | Every rule in the preview extension v3.44.0 and the fix-list item that covers it |
+
+The tab is read-only. Its data is `data/migration-v3.js`, built from copies of the inputs in `tools/migration/sources/`:
+
+```sh
+python3 tools/migration/build-migration.py
+```
+
+The inputs are the v3 mapping rows (`mapping-v2-rows-2026-12-03.json`), the NDS token files of the preview extension v3.44.0 (library 2416477373548507558, 31 Oct 2026), the production Mooncake files (checked against the mapping table: 293 of 293 Fortuna values match), and `DEV-FIXES.md` and `COVERAGE.md` from the handoff repo `UDS-Colour-Migration-Handoff-v2`.
+
 ## Files
 
 | Path | What it is |

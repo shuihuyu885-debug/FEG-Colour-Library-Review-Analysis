@@ -120,6 +120,7 @@
     // Small interface for add-on views (Colour Foundation V2).
     window.NDSApp = { dataVersion: version, esc, swatch, valText, cmtButton, openDiscussion, showView, D, BY_NAME, BY_ID, CTX, CONTEXTS, prefillAudit };
     if (window.NDSV2View) window.NDSV2View.init(window.NDSApp);
+    if (window.NDSMigrationView) window.NDSMigrationView.init(window.NDSApp);
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
       if (!$('#popover').hidden) return hidePopover();
@@ -150,7 +151,7 @@
       });
     });
     const initial = location.hash.slice(1) || store.get(KEYS.view, 'explorer');
-    showView(['explorer', 'matrix', 'pairing', 'semantic', 'v2', 'audit'].includes(initial) ? initial : 'explorer');
+    showView(['explorer', 'matrix', 'pairing', 'semantic', 'v2', 'migration', 'audit'].includes(initial) ? initial : 'explorer');
   }
 
   // ---------- View 1: Explorer ----------

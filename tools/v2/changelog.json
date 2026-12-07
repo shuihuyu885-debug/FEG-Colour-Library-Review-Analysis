@@ -1,0 +1,420 @@
+{
+ "description": "Implemented Colour Foundation V2 changes (2026-10-16). Each entry is matched to the variable diff by token name and mode. Edit reasons and statuses here.",
+ "changes": [
+  {
+   "id": "B-NEW",
+   "title": "Violet scale and Casa Yellow",
+   "tokens": [
+    "palette/violet/*",
+    "palette/brand/casa-yellow"
+   ],
+   "approval": "A07, A02",
+   "reason": "Official Fortuna violets kept exactly at steps 10 and 40; OKLCH UI shades matched to palette/blue lightness. Official Casa Yellow for CP Dark accents."
+  },
+  {
+   "id": "B-01",
+   "title": "ftn-secondary to Electric Violet",
+   "tokens": [
+    "palette/brand/ftn-secondary"
+   ],
+   "approval": "Addendum",
+   "reason": "Fortuna 2026 has no blue. Alias to palette/violet/40."
+  },
+  {
+   "id": "B-02",
+   "title": "ftn-secondary-dark to Dark Violet",
+   "tokens": [
+    "palette/brand/ftn-secondary-dark"
+   ],
+   "approval": "Addendum",
+   "reason": "Alias to palette/violet/10."
+  },
+  {
+   "id": "B-03",
+   "title": "psk-secondary to Bright Red",
+   "tokens": [
+    "palette/brand/psk-secondary"
+   ],
+   "approval": "A03",
+   "reason": "Official PSK Bright Red #FF0013. White text on it is 3.99 (risk, no library consumer)."
+  },
+  {
+   "id": "B-04",
+   "title": "ftn-secondary-light to soft lavender",
+   "tokens": [
+    "palette/brand/ftn-secondary-light"
+   ],
+   "approval": "Addendum",
+   "reason": "Alias to palette/violet/120 #A6A3F6 (closest to the #B99AF4 reference)."
+  },
+  {
+   "id": "S5-01/02",
+   "title": "FTN Light selected and brand border to violet",
+   "tokens": [
+    "color/content/selected@FTN Light",
+    "color/border/brand@FTN Light"
+   ],
+   "approval": "A01",
+   "reason": "Yellow on white is unreadable; Electric Violet passes 8.64."
+  },
+  {
+   "id": "S5-03/04",
+   "title": "CP Dark selected and active to Casa Yellow",
+   "tokens": [
+    "color/content/selected@CP Dark",
+    "color/content/active@CP Dark"
+   ],
+   "approval": "A02",
+   "reason": "Removes the cross-brand Fortuna alias; keeps the yellow accent (12.96)."
+  },
+  {
+   "id": "FIX-01",
+   "title": "FTN Light on-active to black",
+   "tokens": [
+    "color/content/on-active@FTN Light"
+   ],
+   "approval": "A05",
+   "reason": "White on Fortuna Yellow fails (1.36)."
+  },
+  {
+   "id": "FIX-03",
+   "title": "LobBet hover surfaces darken",
+   "tokens": [
+    "color/surface-hover/brand@LobBet",
+    "color/surface-hover/selected@LobBet",
+    "color/surface-hover/active@LobBet",
+    "color-perma/surface/active-hover@LobBet"
+   ],
+   "approval": "A05",
+   "reason": "Hover was lighter than the brand surface and lost the white label (1.94)."
+  },
+  {
+   "id": "FIX-04",
+   "title": "on-money to white",
+   "tokens": [
+    "color/content/on-money"
+   ],
+   "approval": "A05",
+   "reason": "Black on money green fails everywhere (3.91)."
+  },
+  {
+   "id": "FIX-05",
+   "title": "Sub-header text to white",
+   "tokens": [
+    "color/content/on-sub-header"
+   ],
+   "approval": "A05",
+   "reason": "Grey on red and green headers fails (3.92 / 3.41)."
+  },
+  {
+   "id": "FIX-06",
+   "title": "PSK Dark selected and brand borders",
+   "tokens": [
+    "color/border/selected@PSK Dark",
+    "color/border/brand@PSK Dark"
+   ],
+   "approval": "A05",
+   "reason": "PSK blue border disappears on dark (2.25)."
+  },
+  {
+   "id": "FIX-07",
+   "title": "Input border contrast",
+   "tokens": [
+    "color/border/input"
+   ],
+   "approval": "A05",
+   "reason": "Input boundary under 3:1 in both themes."
+  },
+  {
+   "id": "FIX-08",
+   "title": "Lighter input fill (Light)",
+   "tokens": [
+    "color/surface/input"
+   ],
+   "approval": "A05",
+   "reason": "Placeholder just under 4.5 (4.48)."
+  },
+  {
+   "id": "FIX-09",
+   "title": "Positive hover darker in dark modes",
+   "tokens": [
+    "color/meaning-hover/positive"
+   ],
+   "approval": "A05",
+   "reason": "White on #119522 fails (3.92); Light modes already used #0D741B."
+  },
+  {
+   "id": "SB",
+   "title": "SafeBet roles",
+   "tokens": [
+    "color/surface/safebet",
+    "color/meaning/safebet",
+    "color/content/on-safebet"
+   ],
+   "approval": "A09, A10",
+   "reason": "SafeBet roles, cross-brand on the lime scale (final state 2026-10-19). surface/safebet opaque: Dark lime/10, Light lime/140. meaning/safebet: Dark lime/120, Light lime/30. on-safebet: Dark white (9.90), Light lime/10 (9.08). History: created 2026-10-16 on badge/green with opacity; moved to lime 2026-10-19."
+  },
+  {
+   "id": "STY-01",
+   "title": "Marketing gradient styles off Fortuna blue",
+   "tokens": [],
+   "valuesLabel": "3 styles",
+   "approval": "V2-01",
+   "reason": "FTN Light/mk-ako-card, FTN Dark/mk-wc-ako-card and FTN Light/mk-cas-cs-card: #0125FF → Electric Violet #5507DA. Paint styles (not variables); stops and alpha unchanged. No layers in this file use them."
+  },
+  {
+   "id": "DOC-01",
+   "title": "casa-primary reason recorded",
+   "tokens": [],
+   "valuesLabel": "description",
+   "approval": "A04, V2-02",
+   "reason": "Variable description now states why #D2252A is kept instead of the official #ED1C24 (white text 5.20 vs 4.38)."
+  },
+  {
+   "id": "LIME",
+   "title": "Lime scale (SafeBet family)",
+   "tokens": [
+    "palette/lime/*"
+   ],
+   "approval": "2026-10-19 brief",
+   "reason": "14 new Base primitives, lime/10 to /140, the SafeBet colour family. Anchors 10, 110, 120, 130, 140 (inferred); 20 to 100 generated. lime/120 has the same value as palette/badge/green #C8E651. Used by SafeBet and the FTN offer badge."
+  },
+  {
+   "id": "SB-LIME",
+   "title": "SafeBet roles move to the lime scale",
+   "tokens": [
+    "color/surface/safebet",
+    "color/meaning/safebet"
+   ],
+   "approval": "2026-10-19",
+   "reason": "surface/safebet → lime/120 (same colour, opacity 20% Dark / 30% Light kept). meaning/safebet Dark → lime/120 (same colour), Light green/20 → lime/30 #566222: fixes P66 (4.24 → 5.26). on-safebet unchanged."
+  },
+  {
+   "id": "SB-OPAQUE",
+   "title": "SafeBet surface opaque on the lime scale",
+   "tokens": [
+    "color/surface/safebet",
+    "color/content/on-safebet"
+   ],
+   "approval": "2026-10-19 (designer edit, audited and corrected)",
+   "reason": "Dark modes: lime/10 surface with white text (9.90). Light modes: lime/140 surface with lime/10 text (9.08). The designer's edit had CP, PSK and LobBet swapped (1.00 to 2.12); corrected after audit."
+  },
+  {
+   "id": "OB-LIME",
+   "title": "FTN offer badge on the lime scale",
+   "tokens": [
+    "color/surface/offer-badge@FTN Dark",
+    "color/surface/offer-badge@FTN Light",
+    "color/border/offer-badge@FTN Light",
+    "color/content/offer-badge@FTN Light"
+   ],
+   "approval": "2026-10-19",
+   "reason": "FTN Dark fill lime/120 (same colour). FTN Light fill lime/60 (black text 5.55, 3.18 vs page), border lime/60 (1.41 → 3.18), text lime/30 (P18 1.41 → 6.63)."
+  }
+ ],
+ "extendedChecks": [
+  [
+   "content/active + selected FTN Light #5507DA on all 6 Light surfaces",
+   "n/a",
+   "min 7.27",
+   "4.5:1",
+   "No regression",
+   "background/base is the lowest"
+  ],
+  [
+   "content/active + selected CP Dark #FFEC00 on all 6 Dark surfaces",
+   "min 8.70",
+   "min 9.75",
+   "4.5:1",
+   "No regression",
+   "surface/action is the lowest"
+  ],
+  [
+   "border/selected + brand PSK Dark #75A6FF on 6 Dark surfaces",
+   "min 1.69",
+   "min 4.89",
+   "3:1",
+   "No regression",
+   "surface/action is the lowest"
+  ],
+  [
+   "border/input Dark on 6 Dark surfaces",
+   "min 1.00",
+   "min 3.06",
+   "3:1",
+   "No regression",
+   ""
+  ],
+  [
+   "border/input Light on surface/input (its own fill)",
+   "1.67",
+   "2.90",
+   "3:1",
+   "Residual",
+   "Improved but under 3:1; the outer edge on the page passes at 3.45"
+  ],
+  [
+   "surface/input fill vs white page (Light)",
+   "1.27",
+   "1.18",
+   "none",
+   "Improved",
+   "Lower, but not a requirement; the boundary is carried by border/input"
+  ],
+  [
+   "White text on palette/brand/psk-secondary",
+   "4.62",
+   "3.99",
+   "4.5:1",
+   "Risk",
+   "No library consumer; verify components before publishing"
+  ],
+  [
+   "White text on ftn-secondary / ftn-secondary-dark",
+   "7.74 / 13.05",
+   "8.64 / 16.10",
+   "4.5:1",
+   "Improved",
+   ""
+  ],
+  [
+   "#260C60 text on ftn-secondary-light",
+   "n/a",
+   "7.04",
+   "4.5:1",
+   "No regression",
+   "Was blue #1F3EFF; no library consumer"
+  ],
+  [
+   "LobBet hover vs default brand surface",
+   "n/a",
+   "1.34",
+   "none",
+   "No regression",
+   "Hover cue only, not a WCAG requirement"
+  ],
+  [
+   "on-offer-badge on surface/offer-badge, FTN Light",
+   "14.89",
+   "5.55",
+   "4.5:1",
+   "Lower, still passes",
+   "Fill moved from #C8E651 to lime/60"
+  ],
+  [
+   "surface/offer-badge fill vs page, FTN Light",
+   "1.41",
+   "3.18",
+   "3:1",
+   "Improved",
+   "The badge edge is now visible on white"
+  ],
+  [
+   "content/secondary placed on the FTN Light offer-badge fill",
+   "6.40",
+   "2.38",
+   "4.5:1",
+   "Risk",
+   "Not a pairing: badge text must use on-offer-badge (5.55)"
+  ],
+  [
+   "on-money placed directly on page surfaces (Light)",
+   "17.66 to 21",
+   "1.00 to 1.18",
+   "4.5:1",
+   "Risk",
+   "Not a pairing: on-money is white for the money fill (21 combinations)"
+  ],
+  [
+   "Black text on the darker LobBet / positive hovers",
+   "5.34 to 10.82",
+   "3.43 to 3.53",
+   "4.5:1",
+   "Risk",
+   "Not a pairing: these fills want white on-* text (8 combinations)"
+  ],
+  [
+   "SafeBet surface vs page",
+   "n/a",
+   "Dark 1.45 to 1.94, Light about 1.0",
+   "none",
+   "Residual",
+   "Opaque fill blends with the page; meaning/safebet as border carries the edge (5.57+)"
+  ]
+ ],
+ "onHold": [
+  {
+   "id": "FIX-18",
+   "title": "Live split (meaning/live vs live-indicator)",
+   "status": "On hold for team discussion (2026-10-16)",
+   "note": "Nothing created or rebound. Impact record: Working Log section 07 (Figma node 5519:3728)."
+  },
+  {
+   "id": "FIX-15",
+   "title": "Offer badge used as text",
+   "status": "Partly done",
+   "note": "FTN Light fixed (lime/30, 6.63). CP Dark 3.21 and PSK Dark 3.39 still fail; see V2.1 proposals PR-01."
+  },
+  {
+   "id": "FIX-12 / FIX-14",
+   "title": "on-content-primary retirement, status overlays",
+   "status": "Needs evidence",
+   "note": "Usage scan and component review first."
+  },
+  {
+   "id": "V2-03 / V2-05",
+   "title": "PSK Palatinate, LobBet brand surface",
+   "status": "Brand decision",
+   "note": "Carried over from the V2 proposal."
+  },
+  {
+   "id": "Publish",
+   "title": "Publish the NDS library",
+   "status": "Not done",
+   "note": "Outside this brief; after the checks above."
+  },
+  {
+   "id": "Risk",
+   "title": "psk-secondary white text 3.99",
+   "status": "Component check",
+   "note": "Before publishing."
+  },
+  {
+   "id": "OB",
+   "title": "FTN Dark offer-badge border and text still alias badge/green",
+   "status": "Optional tidy-up",
+   "note": "Same colour as lime/120; only the alias differs from the fill."
+  }
+ ],
+ "workingLog": "https://www.figma.com/design/RKduL8UHSJyIMVyotTzSZS/NDS---Tokens---Variables-library?node-id=5507-3728",
+ "proposalIssues": {
+  "V2-01": {
+   "status": "Resolved",
+   "detail": "No semantic token resolves to Fortuna blue any more; FTN Light active, selected and borders use violet/40. The three marketing gradient styles (FTN Light/mk-ako-card, FTN Dark/mk-wc-ako-card, FTN Light/mk-cas-cs-card) moved from #0125FF to #5507DA, stops and alpha unchanged."
+  },
+  "V2-02": {
+   "status": "Resolved by decision",
+   "detail": "casa-primary kept at #D2252A (A04). The reason is now recorded in the variable description."
+  },
+  "V2-03": {
+   "status": "Open",
+   "detail": "psk-primary still #1752BF. Brand decision pending."
+  },
+  "V2-04": {
+   "status": "Resolved",
+   "detail": "psk-secondary is #FF0013. White text on it is 3.99: check components before publishing."
+  },
+  "V2-05": {
+   "status": "Open",
+   "detail": "lob-primary still #1B8751. Brand decision pending."
+  },
+  "V2-06": {
+   "status": "Partly resolved",
+   "detail": "Added: Casa Yellow, Electric Violet, Dark Violet (LOB Green and Mint already existed). Still missing: Warm Yellow #FFBD0B, Palatinate Blue #1726E0, Deep Blue #011471, Lime Green #D2F973, Light Green #CCF8E1, Coral Red #FF5353. Add only when a semantic role needs them."
+  },
+  "V2-07": {
+   "status": "Mitigated",
+   "detail": "No semantic token uses violet in a dark mode; FTN Dark keeps Fortuna Yellow. If violet is needed on dark, use violet/110 or lighter (ftn-secondary-light, violet/120, is 6.90 on #22222A)."
+  }
+ }
+}

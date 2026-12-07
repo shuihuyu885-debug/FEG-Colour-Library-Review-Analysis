@@ -53,7 +53,12 @@
       context: ctx.id, contextLabel: ctx.label,
     };
   }
+  // Proposal-level target (e.g. a V2 fix). key: proposal:<id>
+  function proposalTarget(id, title) {
+    return { type: 'proposal', key: `proposal:${id}`, tokenIds: [], proposalId: id, title };
+  }
   function targetLabel(t) {
+    if (t.type === 'proposal') return `${t.proposalId} ${t.title}`;
     if (t.type === 'token') return t.tokenName;
     if (t.type === 'mode') return `${t.tokenName} · ${t.contextLabel}`;
     return `${t.foreground.name} on ${t.background.name} · ${t.contextLabel}`;
@@ -173,7 +178,7 @@
 
   window.NDSDiscussions = {
     SCHEMA, STORAGE_KEY,
-    tokenTarget, modeTarget, pairTarget, targetLabel,
+    tokenTarget, modeTarget, pairTarget, proposalTarget, targetLabel,
     create, reply, setStatus, addFigmaLink, linkAudit,
     all, find, forKey, involving, counts,
     exportData, importData,

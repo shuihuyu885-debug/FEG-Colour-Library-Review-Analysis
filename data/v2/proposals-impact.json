@@ -1,0 +1,1988 @@
+{
+ "builtAt": "2026-10-19T10:00:44.951Z",
+ "baselineFailing": 55,
+ "baselineChecks": 462,
+ "proposals": [
+  {
+   "id": "PR-03",
+   "priority": 1,
+   "tier": "T2",
+   "title": "Text on status overlays (Light)",
+   "pairs": "P52, P53, P54",
+   "checks": 9,
+   "type": "Colour fix",
+   "status": "Recommended",
+   "recommended": "PR-03A",
+   "rejected": [
+    "PR-03C"
+   ],
+   "recommendation": "Raise color/overlay/error, info and positive from 80% to 95% alpha in the three Light modes only. Lowest white-text contrast: error 5.22, info 5.36, positive 4.85. Dark modes unchanged."
+  },
+  {
+   "id": "PR-01",
+   "priority": 1,
+   "tier": "T2",
+   "title": "Offer badge used as text",
+   "pairs": "P18",
+   "checks": 2,
+   "type": "Colour fix",
+   "status": "Partly implemented",
+   "recommended": "PR-01A",
+   "rejected": [],
+   "recommendation": "FTN Light done on 2026-10-19 (lime/30, 1.41 → 6.63). Remaining: color/content/offer-badge CP Dark → palette/blue/110 (3.21 → 6.00), PSK Dark → palette/red/120 (3.39 → 6.75). Filled badges keep their colours."
+  },
+  {
+   "id": "PR-02",
+   "priority": 1,
+   "tier": "T2",
+   "title": "SafeBet label on its own tint (Light)",
+   "pairs": "P66",
+   "checks": 0,
+   "type": "Colour fix",
+   "status": "Implemented",
+   "recommended": null,
+   "rejected": [],
+   "recommendation": "Implemented on 2026-10-19 with the lime scale: meaning/safebet Light → palette/lime/30. Now 6.08 on the opaque SafeBet surface."
+  },
+  {
+   "id": "PR-05",
+   "priority": 1,
+   "tier": "T1",
+   "title": "on-content-primary duplicates content/primary",
+   "pairs": "P43",
+   "checks": 7,
+   "type": "Retire",
+   "status": "Recommended after usage scan",
+   "recommended": null,
+   "rejected": [
+    "PR-05A"
+   ],
+   "recommendation": "Retire color/content/on-content-primary: consumers using it as ordinary text move to content/primary, true ‘on’ uses move to content/primary-inverted (P46, 21:1). No colour change. Inverting its values (A) is rejected."
+  },
+  {
+   "id": "PR-06",
+   "priority": 1,
+   "tier": "T2",
+   "title": "Text on the inverted surface",
+   "pairs": "P45, P62",
+   "checks": 14,
+   "type": "Usage rule",
+   "status": "Recommended",
+   "recommended": null,
+   "rejected": [
+    "PR-06B"
+   ],
+   "recommendation": "FIX-11: text on surface/inverted-bw uses content/primary (21:1). Mark P45 and P62 as invalid pairings. Making inverted-bw a true inverse (B) is rejected."
+  },
+  {
+   "id": "PR-09",
+   "priority": 1,
+   "tier": "T2",
+   "title": "Live dot",
+   "pairs": "P59",
+   "checks": 4,
+   "type": "New token",
+   "status": "On hold",
+   "recommended": "PR-09A",
+   "rejected": [
+    "PR-09X"
+   ],
+   "recommendation": "If the split is approved: new color/meaning/live-indicator for dots (FTN Dark yellow, CP / PSK Dark and LobBet green/60, Light green/20); meaning/live stays the badge fill. On hold for the team discussion."
+  },
+  {
+   "id": "PR-04",
+   "priority": 2,
+   "tier": "T3",
+   "title": "Tooltip text",
+   "pairs": "P50",
+   "checks": 3,
+   "type": "New token",
+   "status": "Recommended",
+   "recommended": "PR-04A",
+   "rejected": [],
+   "recommendation": "New Theme token color/content/on-tooltip → white (9.84 Light, 11.87 Dark). Encodes FIX-13."
+  },
+  {
+   "id": "PR-07",
+   "priority": 2,
+   "tier": "T3",
+   "title": "Fills placed on the brand header",
+   "pairs": "P60, P61",
+   "checks": 9,
+   "type": "Usage rule",
+   "status": "Recommended",
+   "recommended": null,
+   "rejected": [],
+   "recommendation": "FIX-10: chips and badges on surface/brand use surface/betslip-badge with on-betslip-badge (4.53 or more). Mark P60 and P61 as invalid pairings."
+  },
+  {
+   "id": "PR-08",
+   "priority": 2,
+   "tier": "T3",
+   "title": "Disabled text",
+   "pairs": "P42",
+   "checks": 7,
+   "type": "Exempt",
+   "status": "Recommended",
+   "recommended": null,
+   "rejected": [],
+   "recommendation": "Record as WCAG-exempt. Optional: Light disabled grey/90 → grey/84 (2.13 → 3.03)."
+  }
+ ],
+ "results": [
+  {
+   "id": "PR-01A",
+   "title": "offer-badge text: CP Dark blue/110, PSK Dark red/120",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 2,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 12,
+     "broken": 0
+    }
+   },
+   "rows": [
+    {
+     "pair": "P18",
+     "tier": "T2",
+     "fg": "color/content/offer-badge",
+     "bg": "color/surface/primary",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 3.21,
+     "after": 6,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P18",
+     "tier": "T2",
+     "fg": "color/content/offer-badge",
+     "bg": "color/surface/primary",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 3.39,
+     "after": 6.75,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [],
+   "t4Fixed": 12
+  },
+  {
+   "id": "PR-03A",
+   "title": "status overlays 95% in Light",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 9,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 9,
+     "broken": 18
+    }
+   },
+   "rows": [
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 4.09,
+     "after": 5.24,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 4.09,
+     "after": 5.24,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 4.09,
+     "after": 5.24,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 3.97,
+     "after": 5.37,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 3.97,
+     "after": 5.37,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 3.97,
+     "after": 5.37,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 3.69,
+     "after": 4.88,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 3.69,
+     "after": 4.88,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 3.69,
+     "after": 4.88,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/error",
+     "ctx": "FTN Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/error",
+     "ctx": "CP Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/error",
+     "ctx": "PSK Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/error",
+     "ctx": "FTN Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/error",
+     "ctx": "CP Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/error",
+     "ctx": "PSK Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/info",
+     "ctx": "FTN Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/info",
+     "ctx": "CP Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/info",
+     "ctx": "PSK Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/info",
+     "ctx": "FTN Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/info",
+     "ctx": "CP Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/info",
+     "ctx": "PSK Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/positive",
+     "ctx": "FTN Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/positive",
+     "ctx": "CP Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/positive",
+     "ctx": "PSK Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/positive",
+     "ctx": "FTN Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/positive",
+     "ctx": "CP Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/positive",
+     "ctx": "PSK Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    }
+   ],
+   "t4Fixed": 9
+  },
+  {
+   "id": "PR-03C",
+   "title": "status overlays 95% in all modes",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 9,
+     "broken": 0,
+     "better": 0,
+     "worse": 12
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 9,
+     "broken": 22
+    }
+   },
+   "rows": [
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "FTN Dark",
+     "before": 7.17,
+     "after": 5.97,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 4.09,
+     "after": 5.24,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 7.17,
+     "after": 5.97,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 4.09,
+     "after": 5.24,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 7.17,
+     "after": 5.97,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 4.09,
+     "after": 5.24,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P52",
+     "tier": "T2",
+     "fg": "color/content/on-negative",
+     "bg": "color/overlay/error",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 7.17,
+     "after": 5.97,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "FTN Dark",
+     "before": 7.32,
+     "after": 6.24,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 3.97,
+     "after": 5.37,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 7.32,
+     "after": 6.24,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 3.97,
+     "after": 5.37,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 7.32,
+     "after": 6.24,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 3.97,
+     "after": 5.37,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P53",
+     "tier": "T2",
+     "fg": "color/content/on-info",
+     "bg": "color/overlay/info",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 7.32,
+     "after": 6.24,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "FTN Dark",
+     "before": 6.75,
+     "after": 5.67,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 3.69,
+     "after": 4.88,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 6.75,
+     "after": 5.67,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 3.69,
+     "after": 4.88,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 6.75,
+     "after": 5.67,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 3.69,
+     "after": 4.88,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P54",
+     "tier": "T2",
+     "fg": "color/content/on-positive",
+     "bg": "color/overlay/positive",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 6.75,
+     "after": 5.67,
+     "outcome": "worse"
+    }
+   ],
+   "t4Broken": [
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/error",
+     "ctx": "FTN Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/error",
+     "ctx": "CP Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/error",
+     "ctx": "PSK Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/error",
+     "ctx": "FTN Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/error",
+     "ctx": "CP Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/error",
+     "ctx": "PSK Light",
+     "before": 4.87,
+     "after": 3.95,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/info",
+     "ctx": "FTN Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/info",
+     "ctx": "CP Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/info",
+     "ctx": "PSK Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/info",
+     "ctx": "FTN Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/info",
+     "ctx": "CP Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/info",
+     "ctx": "PSK Light",
+     "before": 5.01,
+     "after": 3.85,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/positive",
+     "ctx": "FTN Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/positive",
+     "ctx": "CP Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/primary",
+     "bg": "color/overlay/positive",
+     "ctx": "PSK Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/overlay/positive",
+     "ctx": "FTN Dark",
+     "before": 5.09,
+     "after": 4.27,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/overlay/positive",
+     "ctx": "CP Dark",
+     "before": 5.09,
+     "after": 4.27,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/overlay/positive",
+     "ctx": "PSK Dark",
+     "before": 5.09,
+     "after": 4.27,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/overlay/positive",
+     "ctx": "LobBet",
+     "before": 5.09,
+     "after": 4.27,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/positive",
+     "ctx": "FTN Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/positive",
+     "ctx": "CP Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/overlay/positive",
+     "ctx": "PSK Light",
+     "before": 5.39,
+     "after": 4.24,
+     "outcome": "broken"
+    }
+   ],
+   "t4Fixed": 9
+  },
+  {
+   "id": "PR-04A",
+   "title": "tooltip text uses new on-tooltip (white)",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 3,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 0,
+     "broken": 0
+    }
+   },
+   "rows": [
+    {
+     "pair": "P50",
+     "tier": "T3",
+     "fg": "color/content/perma-white",
+     "bg": "color/overlay/tooltip-default",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 2,
+     "after": 9.84,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P50",
+     "tier": "T3",
+     "fg": "color/content/perma-white",
+     "bg": "color/overlay/tooltip-default",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 2,
+     "after": 9.84,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P50",
+     "tier": "T3",
+     "fg": "color/content/perma-white",
+     "bg": "color/overlay/tooltip-default",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 2,
+     "after": 9.84,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [],
+   "t4Fixed": 0
+  },
+  {
+   "id": "PR-05A",
+   "title": "invert on-content-primary",
+   "tiers": {
+    "T1": {
+     "fixed": 7,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 0,
+     "broken": 49
+    }
+   },
+   "rows": [
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "FTN Dark",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P43",
+     "tier": "T1",
+     "fg": "color/content/on-content-primary",
+     "bg": "color/content/primary",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "FTN Dark",
+     "before": 19.27,
+     "after": 1.08,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "CP Dark",
+     "before": 19.27,
+     "after": 1.08,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "PSK Dark",
+     "before": 19.27,
+     "after": 1.08,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "LobBet",
+     "before": 19.27,
+     "after": 1.08,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "FTN Light",
+     "before": 17.66,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "CP Light",
+     "before": 17.66,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/background/base",
+     "ctx": "PSK Light",
+     "before": 17.66,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "FTN Dark",
+     "before": 15.78,
+     "after": 1.33,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "CP Dark",
+     "before": 15.78,
+     "after": 1.33,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "PSK Dark",
+     "before": 15.78,
+     "after": 1.33,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "LobBet",
+     "before": 15.78,
+     "after": 1.33,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "FTN Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "CP Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/primary",
+     "ctx": "PSK Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "FTN Dark",
+     "before": 17.67,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "CP Dark",
+     "before": 17.67,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "PSK Dark",
+     "before": 17.67,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "LobBet",
+     "before": 17.67,
+     "after": 1.18,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "FTN Light",
+     "before": 18.94,
+     "after": 1.1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "CP Light",
+     "before": 18.94,
+     "after": 1.1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/secondary",
+     "ctx": "PSK Light",
+     "before": 18.94,
+     "after": 1.1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "FTN Dark",
+     "before": 14.39,
+     "after": 1.45,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "CP Dark",
+     "before": 14.39,
+     "after": 1.45,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "PSK Dark",
+     "before": 14.39,
+     "after": 1.45,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "LobBet",
+     "before": 14.39,
+     "after": 1.45,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "FTN Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "CP Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/panel",
+     "ctx": "PSK Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/action",
+     "ctx": "FTN Dark",
+     "before": 11.87,
+     "after": 1.76,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/on-content-primary",
+     "bg": "color/surface/action",
+     "ctx": "CP Dark",
+     "before": 11.87,
+     "after": 1.76,
+     "outcome": "broken"
+    }
+   ],
+   "t4Fixed": 0
+  },
+  {
+   "id": "PR-06B",
+   "title": "inverted-bw as a true inverse",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 7,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 9,
+     "broken": 9,
+     "better": 1,
+     "worse": 2
+    },
+    "T4": {
+     "fixed": 7,
+     "broken": 14
+    }
+   },
+   "rows": [
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "FTN Dark",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P44",
+     "tier": "T3",
+     "fg": "color/content/primary",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "FTN Dark",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "CP Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "PSK Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P45",
+     "tier": "T2",
+     "fg": "color/content/primary-inverted",
+     "bg": "color/surface/inverted-bw",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P60",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/brand",
+     "kind": "non-text",
+     "ctx": "FTN Dark",
+     "before": 15.38,
+     "after": 1.36,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P60",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/brand",
+     "kind": "non-text",
+     "ctx": "FTN Light",
+     "before": 1.36,
+     "after": 15.38,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P60",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/brand",
+     "kind": "non-text",
+     "ctx": "CP Light",
+     "before": 5.2,
+     "after": 4.03,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P60",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/brand",
+     "kind": "non-text",
+     "ctx": "PSK Dark",
+     "before": 2.99,
+     "after": 7.01,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P60",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/brand",
+     "kind": "non-text",
+     "ctx": "PSK Light",
+     "before": 7.01,
+     "after": 2.99,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P60",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/brand",
+     "kind": "non-text",
+     "ctx": "LobBet",
+     "before": 4.63,
+     "after": 4.53,
+     "outcome": "worse"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "FTN Dark",
+     "before": 1.33,
+     "after": 15.78,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "FTN Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "CP Dark",
+     "before": 1.33,
+     "after": 15.78,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "CP Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "PSK Dark",
+     "before": 1.33,
+     "after": 15.78,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "PSK Light",
+     "before": 1,
+     "after": 21,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P62",
+     "tier": "T3",
+     "fg": "color/surface/inverted-bw",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "LobBet",
+     "before": 1.33,
+     "after": 15.78,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "FTN Dark",
+     "before": 15.83,
+     "after": 1.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "CP Dark",
+     "before": 15.83,
+     "after": 1.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "PSK Dark",
+     "before": 15.83,
+     "after": 1.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "LobBet",
+     "before": 15.83,
+     "after": 1.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "FTN Light",
+     "before": 9.03,
+     "after": 2.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "CP Light",
+     "before": 9.03,
+     "after": 2.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/secondary",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "PSK Light",
+     "before": 9.03,
+     "after": 2.32,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-white",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "FTN Dark",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-white",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "CP Dark",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-white",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "PSK Dark",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-white",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "LobBet",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "FTN Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "CP Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    },
+    {
+     "fg": "color/content/perma-black",
+     "bg": "color/surface/inverted-bw",
+     "ctx": "PSK Light",
+     "before": 21,
+     "after": 1,
+     "outcome": "broken"
+    }
+   ],
+   "t4Fixed": 7
+  },
+  {
+   "id": "PR-08B",
+   "title": "disabled text Light grey/84",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 3,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 0,
+     "broken": 0
+    }
+   },
+   "rows": [],
+   "t4Broken": [],
+   "t4Fixed": 0
+  },
+  {
+   "id": "PR-09A",
+   "title": "new live-indicator for the dot",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 4,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 28,
+     "broken": 0
+    }
+   },
+   "rows": [
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live-indicator",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "FTN Light",
+     "before": 1.36,
+     "after": 5.35,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live-indicator",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "CP Dark",
+     "before": 2.94,
+     "after": 6.74,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live-indicator",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "PSK Dark",
+     "before": 2.94,
+     "after": 6.74,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live-indicator",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "LobBet",
+     "before": 2.94,
+     "after": 6.74,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [],
+   "t4Fixed": 28
+  },
+  {
+   "id": "PR-09X",
+   "title": "change meaning/live itself",
+   "tiers": {
+    "T1": {
+     "fixed": 0,
+     "broken": 4,
+     "better": 0,
+     "worse": 0
+    },
+    "T2": {
+     "fixed": 4,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T3": {
+     "fixed": 0,
+     "broken": 0,
+     "better": 0,
+     "worse": 0
+    },
+    "T4": {
+     "fixed": 24,
+     "broken": 0
+    }
+   },
+   "rows": [
+    {
+     "pair": "P25",
+     "tier": "T1",
+     "fg": "color/content/on-live",
+     "bg": "color/meaning/live",
+     "kind": "text",
+     "ctx": "FTN Light",
+     "before": 15.38,
+     "after": 3.91,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P25",
+     "tier": "T1",
+     "fg": "color/content/on-live",
+     "bg": "color/meaning/live",
+     "kind": "text",
+     "ctx": "CP Dark",
+     "before": 5.35,
+     "after": 2.34,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P25",
+     "tier": "T1",
+     "fg": "color/content/on-live",
+     "bg": "color/meaning/live",
+     "kind": "text",
+     "ctx": "PSK Dark",
+     "before": 5.35,
+     "after": 2.34,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P25",
+     "tier": "T1",
+     "fg": "color/content/on-live",
+     "bg": "color/meaning/live",
+     "kind": "text",
+     "ctx": "LobBet",
+     "before": 5.35,
+     "after": 2.34,
+     "outcome": "broken"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "FTN Light",
+     "before": 1.36,
+     "after": 5.35,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "CP Dark",
+     "before": 2.94,
+     "after": 6.74,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "PSK Dark",
+     "before": 2.94,
+     "after": 6.74,
+     "outcome": "fixed"
+    },
+    {
+     "pair": "P59",
+     "tier": "T2",
+     "fg": "color/meaning/live",
+     "bg": "color/surface/primary",
+     "kind": "non-text",
+     "ctx": "LobBet",
+     "before": 2.94,
+     "after": 6.74,
+     "outcome": "fixed"
+    }
+   ],
+   "t4Broken": [],
+   "t4Fixed": 24
+  }
+ ]
+}

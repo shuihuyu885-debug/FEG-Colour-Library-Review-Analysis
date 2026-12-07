@@ -12,7 +12,7 @@
     get(key, fallback) { try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch { return fallback; } },
     set(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { return false; } },
   };
-  const KEYS = { audit: 'nds-colour-explorer.audit.v1', pairing: 'nds-colour-explorer.pairing.v1', view: 'nds-colour-explorer.view.v1', author: 'nds-colour-explorer.author.v1' };
+  const KEYS = { version: 'nds-colour-explorer.data-version.v1', audit: 'nds-colour-explorer.audit.v1', pairing: 'nds-colour-explorer.pairing.v1', view: 'nds-colour-explorer.view.v1', author: 'nds-colour-explorer.author.v1' };
   const D = window.NDSDiscussions;
   const ICON_COMMENT = '<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H7l-3 2.5V10.5a2 2 0 0 1-1.5-2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>';
   // Comment indicator button. Shows open count; grey when everything is resolved; faint when empty.
@@ -68,7 +68,7 @@
   function directAlias(v, mode) {
     const raw = v.values[mode];
     if (!raw) return '<span class="err">missing</span>';
-    if (raw.type === 'alias') return `<span class="mono">→ ${esc(raw.name)}</span>`;
+    if (raw.type === 'alias') return `<span class="mono">→ ${esc(raw.name)}</span>${raw.opacity ? ` <span class="muted">@ ${Math.round(raw.opacity * 100)}%</span>` : ''}`;
     if (raw.type === 'colour') return '<span class="muted">Literal</span>';
     return '<span class="err">missing</span>';
   }
@@ -77,8 +77,21 @@
   function init() {
     const m = DATA.meta;
     const when = new Date(m.exportedAt);
+    const version = window.NDS_DATA_VERSION || 'v1';
+    $$('[data-version]').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b.dataset.version === version));
+      b.addEventListener('click', () => {
+        if (b.dataset.version === version) return;
+        try { localStorage.setItem(KEYS.version, b.dataset.version); } catch { /* storage unavailable */ }
+        const u = new URL(location.href); u.searchParams.set('data', b.dataset.version); location.href = u.toString();
+      });
+    });
+    if (version === 'v1') {
+      const b = $('#data-problems'); b.hidden = false;
+      b.innerHTML = '<strong>Viewing the V1 baseline</strong> (2026-10-15, before Colour Foundation V2). The current library is V2. Switch with “V2 library” in the header.';
+    }
     $('#source-line').innerHTML =
-      `Source: <a href="${esc(m.source.url)}" target="_blank" rel="noopener">${esc(m.source.fileName)}</a> ` +
+      `<strong>${esc(m.version?.label || 'V1 baseline')}</strong> · Source: <a href="${esc(m.source.url)}" target="_blank" rel="noopener">${esc(m.source.fileName)}</a> ` +
       `<span class="muted">(${esc(m.source.fileKey)})</span> · exported ${esc(when.toISOString().replace('T', ' ').slice(0, 16))} UTC · ` +
       `${m.counts.total} colour variables (Base ${m.counts.Base}, Theme ${m.counts.Theme}, Brand ${m.counts.Brand})`;
     $('#source-line').title = $('#source-line').textContent;
@@ -104,6 +117,9 @@
     initSemantic();
     initPrint();
     initDiscussions();
+    // Small interface for add-on views (Colour Foundation V2).
+    window.NDSApp = { dataVersion: version, esc, swatch, valText, cmtButton, openDiscussion, showView, D, BY_NAME, BY_ID, CTX, CONTEXTS, prefillAudit };
+    if (window.NDSV2View) window.NDSV2View.init(window.NDSApp);
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
       if (!$('#popover').hidden) return hidePopover();
@@ -134,7 +150,7 @@
       });
     });
     const initial = location.hash.slice(1) || store.get(KEYS.view, 'explorer');
-    showView(['explorer', 'matrix', 'pairing', 'semantic', 'audit'].includes(initial) ? initial : 'explorer');
+    showView(['explorer', 'matrix', 'pairing', 'semantic', 'v2', 'audit'].includes(initial) ? initial : 'explorer');
   }
 
   // ---------- View 1: Explorer ----------
@@ -811,6 +827,7 @@
   function refreshDiscussionViews() {
     updateCommentCount();
     renderExplorer(); renderMatrix(); renderPairing(); renderAudit(); renderSemantic();
+    if (window.NDSV2View?.ready) window.NDSV2View.render();
     if (!$('#discussion').hidden) renderDiscussion();
   }
   function openDiscussion(target, opts = {}) {
@@ -840,6 +857,9 @@
   function targetSummary() {
     const t = dp.target;
     const ctxOptions = (sel) => CONTEXTS.map((c) => `<option value="${c.id}"${c.id === sel ? ' selected' : ''}>${esc(c.label)}${c.note ? ' (Theme Dark)' : ''}</option>`).join('');
+    if (t.type === 'proposal') {
+      return `<div class="dp-kind">Colour Foundation V2 proposal</div><div class="dp-title tok">${esc(t.proposalId)}</div><div class="dp-meta">${esc(t.title || '')}</div>`;
+    }
     if (t.type === 'pair') {
       const bg = BY_ID.get(t.background.id), fg = BY_ID.get(t.foreground.id);
       const x = bg && fg ? pairCell(bg, fg, t.context) : { error: true };
@@ -893,7 +913,7 @@
     const panel = $('#discussion');
     const list = panelThreads();
     const t = dp.target;
-    const scopeCtl = t && t.type !== 'pair' ? `<div class="seg" role="group" aria-label="Scope">
+    const scopeCtl = t && t.type !== 'pair' && t.type !== 'proposal' ? `<div class="seg" role="group" aria-label="Scope">
       <button type="button" data-dp="scope" data-v="exact" aria-pressed="${dp.scope === 'exact'}">${t.type === 'mode' ? 'This brand / theme' : 'Token only'}</button>
       <button type="button" data-dp="scope" data-v="related" aria-pressed="${dp.scope === 'related'}">All on this token</button></div>` : '';
     const filterCtl = `<div class="seg" role="group" aria-label="Status">${['all', 'open', 'resolved'].map((f) => `<button type="button" data-dp="filter" data-v="${f}" aria-pressed="${dp.filter === f}">${f[0].toUpperCase() + f.slice(1)}</button>`).join('')}</div>`;
@@ -932,7 +952,9 @@
     const transcript = [`Discussion ${t.id} (${t.status}) opened by ${t.author} on ${t.createdAt.slice(0, 10)}: ${t.body}`,
       ...t.replies.map((r) => `${r.author} (${r.createdAt.slice(0, 10)}): ${r.body}`)].join('\n');
     let subject, collection, context, values;
-    if (tg.type === 'pair') {
+    if (tg.type === 'proposal') {
+      subject = `${tg.proposalId} ${tg.title || ''}`.trim(); collection = ''; context = 'All'; values = '';
+    } else if (tg.type === 'pair') {
       const bg = BY_ID.get(tg.background.id), fg = BY_ID.get(tg.foreground.id);
       const x = bg && fg ? pairCell(bg, fg, tg.context) : { error: true };
       subject = `${tg.foreground.name} on ${tg.background.name}`; collection = 'Pair'; context = tg.contextLabel;

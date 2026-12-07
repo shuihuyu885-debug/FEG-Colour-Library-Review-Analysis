@@ -1,0 +1,3197 @@
+{
+ "meta": {
+  "builtAt": "2026-10-19T10:02:09.057Z",
+  "v1": {
+   "exportedAt": "2026-10-15T13:46:27.906Z",
+   "counts": {
+    "total": 213,
+    "Base": 105,
+    "Theme": 56,
+    "Brand": 52
+   },
+   "fingerprint": 1353698042
+  },
+  "v2": {
+   "exportedAt": "2026-10-19T09:20:14.464Z",
+   "counts": {
+    "total": 245,
+    "Base": 134,
+    "Theme": 56,
+    "Brand": 55
+   },
+   "fingerprint": 3011441303,
+   "version": {
+    "id": "v2",
+    "label": "V2 library (latest)",
+    "date": "2026-10-19",
+    "note": "Colour Foundation V2 in Figma, verified by read-back, with the lime scale, SafeBet on lime and the FTN offer badge on lime (2026-10-19). 245 colour variables. Not yet published."
+   }
+  },
+  "workingLog": "https://www.figma.com/design/RKduL8UHSJyIMVyotTzSZS/NDS---Tokens---Variables-library?node-id=5507-3728"
+ },
+ "variables": {
+  "added": [
+   {
+    "id": "VariableID:5504:3728",
+    "name": "palette/violet/10",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Official Fortuna Dark Violet (Fortuna toolkit 2026, p.12). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#260C60",
+       "css": "#260C60"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3729",
+    "name": "palette/violet/20",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#410DA4",
+       "css": "#410DA4"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3730",
+    "name": "palette/violet/30",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#4B0CBF",
+       "css": "#4B0CBF"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3731",
+    "name": "palette/violet/40",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Official Fortuna Electric Violet (Fortuna toolkit 2026, p.12). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#5507DA",
+       "css": "#5507DA"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3732",
+    "name": "palette/violet/50",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#600DF3",
+       "css": "#600DF3"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3733",
+    "name": "palette/violet/60",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#6519FC",
+       "css": "#6519FC"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3734",
+    "name": "palette/violet/70",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#7352FC",
+       "css": "#7352FC"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3735",
+    "name": "palette/violet/80",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#775FF6",
+       "css": "#775FF6"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3736",
+    "name": "palette/violet/90",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#7C6CF1",
+       "css": "#7C6CF1"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3737",
+    "name": "palette/violet/100",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#897FF2",
+       "css": "#897FF2"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3738",
+    "name": "palette/violet/110",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#9791F4",
+       "css": "#9791F4"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3739",
+    "name": "palette/violet/120",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#A6A3F6",
+       "css": "#A6A3F6"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3740",
+    "name": "palette/violet/130",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#B7B6F8",
+       "css": "#B7B6F8"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3741",
+    "name": "palette/violet/140",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Generated UI shade (OKLCH, lightness matched to palette/blue). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#ECEDFD",
+       "css": "#ECEDFD"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5504:3742",
+    "name": "palette/brand/casa-yellow",
+    "collection": "Base",
+    "change": "B-NEW",
+    "description": "Official Casa yellow (Casa visual identity 2024, p.6). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#FFEC00",
+       "css": "#FFEC00"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3728",
+    "name": "palette/lime/10",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Anchor. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3729",
+    "name": "palette/lime/20",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#4A541E",
+       "css": "#4A541E"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3730",
+    "name": "palette/lime/30",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#566222",
+       "css": "#566222"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3731",
+    "name": "palette/lime/40",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#627027",
+       "css": "#627027"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3732",
+    "name": "palette/lime/50",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#6D7D2C",
+       "css": "#6D7D2C"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3733",
+    "name": "palette/lime/60",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#798B31",
+       "css": "#798B31"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3734",
+    "name": "palette/lime/70",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#859936",
+       "css": "#859936"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3735",
+    "name": "palette/lime/80",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#91A63B",
+       "css": "#91A63B"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3736",
+    "name": "palette/lime/90",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#9DB43F",
+       "css": "#9DB43F"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3737",
+    "name": "palette/lime/100",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Generated between lime/10 and lime/110. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#A9C244",
+       "css": "#A9C244"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3738",
+    "name": "palette/lime/110",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Anchor. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#B8D44A",
+       "css": "#B8D44A"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3739",
+    "name": "palette/lime/120",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Anchor: SafeBet lime, same value as palette/badge/green. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#C8E651",
+       "css": "#C8E651"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3740",
+    "name": "palette/lime/130",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Anchor. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#DFF092",
+       "css": "#DFF092"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5535:3741",
+    "name": "palette/lime/140",
+    "collection": "Base",
+    "change": "LIME",
+    "description": "Anchor. Lime scale for SafeBet. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "Base",
+      "raw": "literal",
+      "after": {
+       "hex": "#F3F9CE",
+       "css": "#F3F9CE"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5515:3728",
+    "name": "color/surface/safebet",
+    "collection": "Brand",
+    "change": "SB",
+    "description": "SafeBet surface, cross-brand, opaque. Dark modes (FTN, CP, PSK Dark, LobBet): palette/lime/10. Light modes: palette/lime/140. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "FTN Dark",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     },
+     {
+      "mode": "FTN Light",
+      "raw": "→ palette/lime/140",
+      "after": {
+       "hex": "#F3F9CE",
+       "css": "#F3F9CE"
+      }
+     },
+     {
+      "mode": "CP Light",
+      "raw": "→ palette/lime/140",
+      "after": {
+       "hex": "#F3F9CE",
+       "css": "#F3F9CE"
+      }
+     },
+     {
+      "mode": "CP Dark",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     },
+     {
+      "mode": "PSK Light",
+      "raw": "→ palette/lime/140",
+      "after": {
+       "hex": "#F3F9CE",
+       "css": "#F3F9CE"
+      }
+     },
+     {
+      "mode": "PSK Dark",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     },
+     {
+      "mode": "LobBet",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5515:3729",
+    "name": "color/meaning/safebet",
+    "collection": "Brand",
+    "change": "SB",
+    "description": "SafeBet label, icon and border, cross-brand. Dark: palette/lime/120. Light: palette/lime/30 (lime/120 fails on white). Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "FTN Dark",
+      "raw": "→ palette/lime/120",
+      "after": {
+       "hex": "#C8E651",
+       "css": "#C8E651"
+      }
+     },
+     {
+      "mode": "FTN Light",
+      "raw": "→ palette/lime/30",
+      "after": {
+       "hex": "#566222",
+       "css": "#566222"
+      }
+     },
+     {
+      "mode": "CP Light",
+      "raw": "→ palette/lime/30",
+      "after": {
+       "hex": "#566222",
+       "css": "#566222"
+      }
+     },
+     {
+      "mode": "CP Dark",
+      "raw": "→ palette/lime/120",
+      "after": {
+       "hex": "#C8E651",
+       "css": "#C8E651"
+      }
+     },
+     {
+      "mode": "PSK Light",
+      "raw": "→ palette/lime/30",
+      "after": {
+       "hex": "#566222",
+       "css": "#566222"
+      }
+     },
+     {
+      "mode": "PSK Dark",
+      "raw": "→ palette/lime/120",
+      "after": {
+       "hex": "#C8E651",
+       "css": "#C8E651"
+      }
+     },
+     {
+      "mode": "LobBet",
+      "raw": "→ palette/lime/120",
+      "after": {
+       "hex": "#C8E651",
+       "css": "#C8E651"
+      }
+     }
+    ]
+   },
+   {
+    "id": "VariableID:5515:3730",
+    "name": "color/content/on-safebet",
+    "collection": "Brand",
+    "change": "SB",
+    "description": "Text on the SafeBet surface. Dark modes: palette/base/white on lime/10. Light modes: palette/lime/10 on lime/140. Colour Foundation V2.",
+    "modes": [
+     {
+      "mode": "FTN Dark",
+      "raw": "→ palette/base/white",
+      "after": {
+       "hex": "#FFFFFF",
+       "css": "#FFFFFF"
+      }
+     },
+     {
+      "mode": "FTN Light",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     },
+     {
+      "mode": "CP Light",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     },
+     {
+      "mode": "CP Dark",
+      "raw": "→ palette/base/white",
+      "after": {
+       "hex": "#FFFFFF",
+       "css": "#FFFFFF"
+      }
+     },
+     {
+      "mode": "PSK Light",
+      "raw": "→ palette/lime/10",
+      "after": {
+       "hex": "#3E4719",
+       "css": "#3E4719"
+      }
+     },
+     {
+      "mode": "PSK Dark",
+      "raw": "→ palette/base/white",
+      "after": {
+       "hex": "#FFFFFF",
+       "css": "#FFFFFF"
+      }
+     },
+     {
+      "mode": "LobBet",
+      "raw": "→ palette/base/white",
+      "after": {
+       "hex": "#FFFFFF",
+       "css": "#FFFFFF"
+      }
+     }
+    ]
+   }
+  ],
+  "modified": [
+   {
+    "id": "VariableID:1:18",
+    "name": "palette/brand/ftn-secondary",
+    "collection": "Base",
+    "mode": "Base",
+    "change": "B-01",
+    "beforeRaw": "literal",
+    "afterRaw": "→ palette/violet/40",
+    "before": {
+     "hex": "#0125FF",
+     "css": "#0125FF"
+    },
+    "after": {
+     "hex": "#5507DA",
+     "css": "#5507DA"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:19",
+    "name": "palette/brand/ftn-secondary-dark",
+    "collection": "Base",
+    "mode": "Base",
+    "change": "B-02",
+    "beforeRaw": "literal",
+    "afterRaw": "→ palette/violet/10",
+    "before": {
+     "hex": "#00169E",
+     "css": "#00169E"
+    },
+    "after": {
+     "hex": "#260C60",
+     "css": "#260C60"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:24",
+    "name": "palette/brand/psk-secondary",
+    "collection": "Base",
+    "mode": "Base",
+    "change": "B-03",
+    "beforeRaw": "literal",
+    "afterRaw": "literal",
+    "before": {
+     "hex": "#EB0011",
+     "css": "#EB0011"
+    },
+    "after": {
+     "hex": "#FF0013",
+     "css": "#FF0013"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:3506:3733",
+    "name": "palette/brand/ftn-secondary-light",
+    "collection": "Base",
+    "mode": "Base",
+    "change": "B-04",
+    "beforeRaw": "literal",
+    "afterRaw": "→ palette/violet/120",
+    "before": {
+     "hex": "#1F3EFF",
+     "css": "#1F3EFF"
+    },
+    "after": {
+     "hex": "#A6A3F6",
+     "css": "#A6A3F6"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:124",
+    "name": "color/surface/input",
+    "collection": "Theme",
+    "mode": "Light",
+    "change": "FIX-08",
+    "beforeRaw": "→ palette/grey/110",
+    "afterRaw": "→ palette/grey/120",
+    "before": {
+     "hex": "#E3E3E9",
+     "css": "#E3E3E9"
+    },
+    "after": {
+     "hex": "#EBEBEF",
+     "css": "#EBEBEF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:148",
+    "name": "color/border/input",
+    "collection": "Theme",
+    "mode": "Dark",
+    "change": "FIX-07",
+    "beforeRaw": "→ palette/grey/60",
+    "afterRaw": "→ palette/grey/82",
+    "before": {
+     "hex": "#363644",
+     "css": "#363644"
+    },
+    "after": {
+     "hex": "#7F7F9C",
+     "css": "#7F7F9C"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:148",
+    "name": "color/border/input",
+    "collection": "Theme",
+    "mode": "Light",
+    "change": "FIX-07",
+    "beforeRaw": "→ palette/grey/90",
+    "afterRaw": "→ palette/grey/80",
+    "before": {
+     "hex": "#B0B0C0",
+     "css": "#B0B0C0"
+    },
+    "after": {
+     "hex": "#8888A0",
+     "css": "#8888A0"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:161",
+    "name": "color/surface-hover/brand",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-03",
+    "beforeRaw": "→ palette/brand/lob-primary-light",
+    "afterRaw": "→ palette/brand/lob-primary-dark",
+    "before": {
+     "hex": "#2AD47F",
+     "css": "#2AD47F"
+    },
+    "after": {
+     "hex": "#167043",
+     "css": "#167043"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:162",
+    "name": "color/surface-hover/selected",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-03",
+    "beforeRaw": "→ palette/brand/lob-primary-light",
+    "afterRaw": "→ palette/brand/lob-primary-dark",
+    "before": {
+     "hex": "#2AD47F",
+     "css": "#2AD47F"
+    },
+    "after": {
+     "hex": "#167043",
+     "css": "#167043"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:163",
+    "name": "color/surface-hover/active",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-03",
+    "beforeRaw": "→ palette/brand/lob-primary-light",
+    "afterRaw": "→ palette/brand/lob-primary-dark",
+    "before": {
+     "hex": "#2AD47F",
+     "css": "#2AD47F"
+    },
+    "after": {
+     "hex": "#167043",
+     "css": "#167043"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:164",
+    "name": "color/content/selected",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "S5-01/02",
+    "beforeRaw": "→ palette/brand/ftn-primary",
+    "afterRaw": "→ palette/brand/ftn-secondary",
+    "before": {
+     "hex": "#FFDB01",
+     "css": "#FFDB01"
+    },
+    "after": {
+     "hex": "#5507DA",
+     "css": "#5507DA"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:164",
+    "name": "color/content/selected",
+    "collection": "Brand",
+    "mode": "CP Dark",
+    "change": "S5-03/04",
+    "beforeRaw": "→ palette/brand/ftn-primary",
+    "afterRaw": "→ palette/brand/casa-yellow",
+    "before": {
+     "hex": "#FFDB01",
+     "css": "#FFDB01"
+    },
+    "after": {
+     "hex": "#FFEC00",
+     "css": "#FFEC00"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:165",
+    "name": "color/content/active",
+    "collection": "Brand",
+    "mode": "CP Dark",
+    "change": "S5-03/04",
+    "beforeRaw": "→ palette/brand/ftn-primary",
+    "afterRaw": "→ palette/brand/casa-yellow",
+    "before": {
+     "hex": "#FFDB01",
+     "css": "#FFDB01"
+    },
+    "after": {
+     "hex": "#FFEC00",
+     "css": "#FFEC00"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:169",
+    "name": "color/content/on-active",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "FIX-01",
+    "beforeRaw": "→ palette/base/white",
+    "afterRaw": "→ palette/base/black",
+    "before": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "after": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "FTN Dark",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "CP Light",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "CP Dark",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "PSK Light",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "PSK Dark",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:174",
+    "name": "color/content/on-money",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-04",
+    "beforeRaw": "→ palette/base/black",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#000000",
+     "css": "#000000"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:186",
+    "name": "color/meaning-hover/positive",
+    "collection": "Brand",
+    "mode": "FTN Dark",
+    "change": "FIX-09",
+    "beforeRaw": "literal",
+    "afterRaw": "literal",
+    "before": {
+     "hex": "#119522",
+     "css": "#119522"
+    },
+    "after": {
+     "hex": "#0D741B",
+     "css": "#0D741B"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:186",
+    "name": "color/meaning-hover/positive",
+    "collection": "Brand",
+    "mode": "CP Dark",
+    "change": "FIX-09",
+    "beforeRaw": "literal",
+    "afterRaw": "literal",
+    "before": {
+     "hex": "#119522",
+     "css": "#119522"
+    },
+    "after": {
+     "hex": "#0D741B",
+     "css": "#0D741B"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:186",
+    "name": "color/meaning-hover/positive",
+    "collection": "Brand",
+    "mode": "PSK Dark",
+    "change": "FIX-09",
+    "beforeRaw": "literal",
+    "afterRaw": "literal",
+    "before": {
+     "hex": "#119522",
+     "css": "#119522"
+    },
+    "after": {
+     "hex": "#0D741B",
+     "css": "#0D741B"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:186",
+    "name": "color/meaning-hover/positive",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-09",
+    "beforeRaw": "literal",
+    "afterRaw": "literal",
+    "before": {
+     "hex": "#119522",
+     "css": "#119522"
+    },
+    "after": {
+     "hex": "#0D741B",
+     "css": "#0D741B"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:1:190",
+    "name": "color/border/selected",
+    "collection": "Brand",
+    "mode": "PSK Dark",
+    "change": "FIX-06",
+    "beforeRaw": "→ palette/brand/psk-primary",
+    "afterRaw": "→ palette/brand/psk-primary-light-content",
+    "before": {
+     "hex": "#1752BF",
+     "css": "#1752BF"
+    },
+    "after": {
+     "hex": "#75A6FF",
+     "css": "#75A6FF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:2743:251",
+    "name": "color-perma/surface/active-hover",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-03",
+    "beforeRaw": "→ palette/brand/lob-primary-light",
+    "afterRaw": "→ palette/brand/lob-primary-dark",
+    "before": {
+     "hex": "#2AD47F",
+     "css": "#2AD47F"
+    },
+    "after": {
+     "hex": "#167043",
+     "css": "#167043"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:2757:198",
+    "name": "color/content/on-sub-header",
+    "collection": "Brand",
+    "mode": "CP Light",
+    "change": "FIX-05",
+    "beforeRaw": "→ palette/grey/100",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#DFDFE6",
+     "css": "#DFDFE6"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:2757:198",
+    "name": "color/content/on-sub-header",
+    "collection": "Brand",
+    "mode": "CP Dark",
+    "change": "FIX-05",
+    "beforeRaw": "→ palette/grey/100",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#DFDFE6",
+     "css": "#DFDFE6"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:2757:198",
+    "name": "color/content/on-sub-header",
+    "collection": "Brand",
+    "mode": "LobBet",
+    "change": "FIX-05",
+    "beforeRaw": "→ palette/grey/100",
+    "afterRaw": "→ palette/base/white",
+    "before": {
+     "hex": "#DFDFE6",
+     "css": "#DFDFE6"
+    },
+    "after": {
+     "hex": "#FFFFFF",
+     "css": "#FFFFFF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:5434:10437",
+    "name": "color/border/brand",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "S5-01/02",
+    "beforeRaw": "→ palette/brand/ftn-primary",
+    "afterRaw": "→ palette/brand/ftn-secondary",
+    "before": {
+     "hex": "#FFDB01",
+     "css": "#FFDB01"
+    },
+    "after": {
+     "hex": "#5507DA",
+     "css": "#5507DA"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:5434:10437",
+    "name": "color/border/brand",
+    "collection": "Brand",
+    "mode": "PSK Dark",
+    "change": "FIX-06",
+    "beforeRaw": "→ palette/brand/psk-primary",
+    "afterRaw": "→ palette/brand/psk-primary-light-content",
+    "before": {
+     "hex": "#1752BF",
+     "css": "#1752BF"
+    },
+    "after": {
+     "hex": "#75A6FF",
+     "css": "#75A6FF"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:5449:3730",
+    "name": "color/surface/offer-badge",
+    "collection": "Brand",
+    "mode": "FTN Dark",
+    "change": "OB-LIME",
+    "beforeRaw": "→ palette/badge/green",
+    "afterRaw": "→ palette/lime/120",
+    "before": {
+     "hex": "#C8E651",
+     "css": "#C8E651"
+    },
+    "after": {
+     "hex": "#C8E651",
+     "css": "#C8E651"
+    },
+    "visual": false
+   },
+   {
+    "id": "VariableID:5449:3730",
+    "name": "color/surface/offer-badge",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "OB-LIME",
+    "beforeRaw": "→ palette/badge/green",
+    "afterRaw": "→ palette/lime/60",
+    "before": {
+     "hex": "#C8E651",
+     "css": "#C8E651"
+    },
+    "after": {
+     "hex": "#798B31",
+     "css": "#798B31"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:5449:3731",
+    "name": "color/content/offer-badge",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "OB-LIME",
+    "beforeRaw": "→ palette/badge/green",
+    "afterRaw": "→ palette/lime/30",
+    "before": {
+     "hex": "#C8E651",
+     "css": "#C8E651"
+    },
+    "after": {
+     "hex": "#566222",
+     "css": "#566222"
+    },
+    "visual": true
+   },
+   {
+    "id": "VariableID:5449:3732",
+    "name": "color/border/offer-badge",
+    "collection": "Brand",
+    "mode": "FTN Light",
+    "change": "OB-LIME",
+    "beforeRaw": "→ palette/badge/green",
+    "afterRaw": "→ palette/lime/60",
+    "before": {
+     "hex": "#C8E651",
+     "css": "#C8E651"
+    },
+    "after": {
+     "hex": "#798B31",
+     "css": "#798B31"
+    },
+    "visual": true
+   }
+  ],
+  "deleted": [],
+  "renamed": [],
+  "unexpected": 0,
+  "modifiedVariables": 21
+ },
+ "changes": [
+  {
+   "id": "B-NEW",
+   "title": "Violet scale and Casa Yellow",
+   "tokens": [
+    "palette/violet/*",
+    "palette/brand/casa-yellow"
+   ],
+   "approval": "A07, A02",
+   "reason": "Official Fortuna violets kept exactly at steps 10 and 40; OKLCH UI shades matched to palette/blue lightness. Official Casa Yellow for CP Dark accents.",
+   "values": 15
+  },
+  {
+   "id": "B-01",
+   "title": "ftn-secondary to Electric Violet",
+   "tokens": [
+    "palette/brand/ftn-secondary"
+   ],
+   "approval": "Addendum",
+   "reason": "Fortuna 2026 has no blue. Alias to palette/violet/40.",
+   "values": 1
+  },
+  {
+   "id": "B-02",
+   "title": "ftn-secondary-dark to Dark Violet",
+   "tokens": [
+    "palette/brand/ftn-secondary-dark"
+   ],
+   "approval": "Addendum",
+   "reason": "Alias to palette/violet/10.",
+   "values": 1
+  },
+  {
+   "id": "B-03",
+   "title": "psk-secondary to Bright Red",
+   "tokens": [
+    "palette/brand/psk-secondary"
+   ],
+   "approval": "A03",
+   "reason": "Official PSK Bright Red #FF0013. White text on it is 3.99 (risk, no library consumer).",
+   "values": 1
+  },
+  {
+   "id": "B-04",
+   "title": "ftn-secondary-light to soft lavender",
+   "tokens": [
+    "palette/brand/ftn-secondary-light"
+   ],
+   "approval": "Addendum",
+   "reason": "Alias to palette/violet/120 #A6A3F6 (closest to the #B99AF4 reference).",
+   "values": 1
+  },
+  {
+   "id": "S5-01/02",
+   "title": "FTN Light selected and brand border to violet",
+   "tokens": [
+    "color/content/selected@FTN Light",
+    "color/border/brand@FTN Light"
+   ],
+   "approval": "A01",
+   "reason": "Yellow on white is unreadable; Electric Violet passes 8.64.",
+   "values": 2
+  },
+  {
+   "id": "S5-03/04",
+   "title": "CP Dark selected and active to Casa Yellow",
+   "tokens": [
+    "color/content/selected@CP Dark",
+    "color/content/active@CP Dark"
+   ],
+   "approval": "A02",
+   "reason": "Removes the cross-brand Fortuna alias; keeps the yellow accent (12.96).",
+   "values": 2
+  },
+  {
+   "id": "FIX-01",
+   "title": "FTN Light on-active to black",
+   "tokens": [
+    "color/content/on-active@FTN Light"
+   ],
+   "approval": "A05",
+   "reason": "White on Fortuna Yellow fails (1.36).",
+   "values": 1
+  },
+  {
+   "id": "FIX-03",
+   "title": "LobBet hover surfaces darken",
+   "tokens": [
+    "color/surface-hover/brand@LobBet",
+    "color/surface-hover/selected@LobBet",
+    "color/surface-hover/active@LobBet",
+    "color-perma/surface/active-hover@LobBet"
+   ],
+   "approval": "A05",
+   "reason": "Hover was lighter than the brand surface and lost the white label (1.94).",
+   "values": 4
+  },
+  {
+   "id": "FIX-04",
+   "title": "on-money to white",
+   "tokens": [
+    "color/content/on-money"
+   ],
+   "approval": "A05",
+   "reason": "Black on money green fails everywhere (3.91).",
+   "values": 7
+  },
+  {
+   "id": "FIX-05",
+   "title": "Sub-header text to white",
+   "tokens": [
+    "color/content/on-sub-header"
+   ],
+   "approval": "A05",
+   "reason": "Grey on red and green headers fails (3.92 / 3.41).",
+   "values": 3
+  },
+  {
+   "id": "FIX-06",
+   "title": "PSK Dark selected and brand borders",
+   "tokens": [
+    "color/border/selected@PSK Dark",
+    "color/border/brand@PSK Dark"
+   ],
+   "approval": "A05",
+   "reason": "PSK blue border disappears on dark (2.25).",
+   "values": 2
+  },
+  {
+   "id": "FIX-07",
+   "title": "Input border contrast",
+   "tokens": [
+    "color/border/input"
+   ],
+   "approval": "A05",
+   "reason": "Input boundary under 3:1 in both themes.",
+   "values": 2
+  },
+  {
+   "id": "FIX-08",
+   "title": "Lighter input fill (Light)",
+   "tokens": [
+    "color/surface/input"
+   ],
+   "approval": "A05",
+   "reason": "Placeholder just under 4.5 (4.48).",
+   "values": 1
+  },
+  {
+   "id": "FIX-09",
+   "title": "Positive hover darker in dark modes",
+   "tokens": [
+    "color/meaning-hover/positive"
+   ],
+   "approval": "A05",
+   "reason": "White on #119522 fails (3.92); Light modes already used #0D741B.",
+   "values": 4
+  },
+  {
+   "id": "SB",
+   "title": "SafeBet roles",
+   "tokens": [
+    "color/surface/safebet",
+    "color/meaning/safebet",
+    "color/content/on-safebet"
+   ],
+   "approval": "A09, A10",
+   "reason": "SafeBet roles, cross-brand on the lime scale (final state 2026-10-19). surface/safebet opaque: Dark lime/10, Light lime/140. meaning/safebet: Dark lime/120, Light lime/30. on-safebet: Dark white (9.90), Light lime/10 (9.08). History: created 2026-10-16 on badge/green with opacity; moved to lime 2026-10-19.",
+   "values": 3
+  },
+  {
+   "id": "STY-01",
+   "title": "Marketing gradient styles off Fortuna blue",
+   "tokens": [],
+   "valuesLabel": "3 styles",
+   "approval": "V2-01",
+   "reason": "FTN Light/mk-ako-card, FTN Dark/mk-wc-ako-card and FTN Light/mk-cas-cs-card: #0125FF → Electric Violet #5507DA. Paint styles (not variables); stops and alpha unchanged. No layers in this file use them.",
+   "values": 0
+  },
+  {
+   "id": "DOC-01",
+   "title": "casa-primary reason recorded",
+   "tokens": [],
+   "valuesLabel": "description",
+   "approval": "A04, V2-02",
+   "reason": "Variable description now states why #D2252A is kept instead of the official #ED1C24 (white text 5.20 vs 4.38).",
+   "values": 0
+  },
+  {
+   "id": "LIME",
+   "title": "Lime scale (SafeBet family)",
+   "tokens": [
+    "palette/lime/*"
+   ],
+   "approval": "2026-10-19 brief",
+   "reason": "14 new Base primitives, lime/10 to /140, the SafeBet colour family. Anchors 10, 110, 120, 130, 140 (inferred); 20 to 100 generated. lime/120 has the same value as palette/badge/green #C8E651. Used by SafeBet and the FTN offer badge.",
+   "values": 14
+  },
+  {
+   "id": "SB-LIME",
+   "title": "SafeBet roles move to the lime scale",
+   "tokens": [
+    "color/surface/safebet",
+    "color/meaning/safebet"
+   ],
+   "approval": "2026-10-19",
+   "reason": "surface/safebet → lime/120 (same colour, opacity 20% Dark / 30% Light kept). meaning/safebet Dark → lime/120 (same colour), Light green/20 → lime/30 #566222: fixes P66 (4.24 → 5.26). on-safebet unchanged.",
+   "values": 0
+  },
+  {
+   "id": "SB-OPAQUE",
+   "title": "SafeBet surface opaque on the lime scale",
+   "tokens": [
+    "color/surface/safebet",
+    "color/content/on-safebet"
+   ],
+   "approval": "2026-10-19 (designer edit, audited and corrected)",
+   "reason": "Dark modes: lime/10 surface with white text (9.90). Light modes: lime/140 surface with lime/10 text (9.08). The designer's edit had CP, PSK and LobBet swapped (1.00 to 2.12); corrected after audit.",
+   "values": 0
+  },
+  {
+   "id": "OB-LIME",
+   "title": "FTN offer badge on the lime scale",
+   "tokens": [
+    "color/surface/offer-badge@FTN Dark",
+    "color/surface/offer-badge@FTN Light",
+    "color/border/offer-badge@FTN Light",
+    "color/content/offer-badge@FTN Light"
+   ],
+   "approval": "2026-10-19",
+   "reason": "FTN Dark fill lime/120 (same colour). FTN Light fill lime/60 (black text 5.55, 3.18 vs page), border lime/60 (1.41 → 3.18), text lime/30 (P18 1.41 → 6.63).",
+   "values": 4
+  }
+ ],
+ "regression": {
+  "checks": 434,
+  "changed": 43,
+  "fixed": 35,
+  "improved": 7,
+  "regressions": 0,
+  "lower": 1,
+  "stillFailing": 0,
+  "failingBefore": 90,
+  "failingAfter": 55,
+  "rows": [
+   {
+    "pair": "P02",
+    "foreground": "color/content/on-brand",
+    "background": "color/surface-hover/brand",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#2AD47F",
+     "ratio": 1.94,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#167043",
+     "ratio": 6.11,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P04",
+    "foreground": "color/content/on-sub-header",
+    "background": "color/surface/brand",
+    "kind": "text",
+    "ctx": "cp-dark",
+    "ctxLabel": "CP Dark",
+    "before": {
+     "fg": "#DFDFE6",
+     "bg": "#D2252A",
+     "ratio": 3.92,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#D2252A",
+     "ratio": 5.2,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P04",
+    "foreground": "color/content/on-sub-header",
+    "background": "color/surface/brand",
+    "kind": "text",
+    "ctx": "cp-light",
+    "ctxLabel": "CP Light",
+    "before": {
+     "fg": "#DFDFE6",
+     "bg": "#D2252A",
+     "ratio": 3.92,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#D2252A",
+     "ratio": 5.2,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P04",
+    "foreground": "color/content/on-sub-header",
+    "background": "color/surface/brand",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#DFDFE6",
+     "bg": "#1B8751",
+     "ratio": 3.41,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#1B8751",
+     "ratio": 4.53,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P06",
+    "foreground": "color/content/on-active",
+    "background": "color/surface/active",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#FFDB01",
+     "ratio": 1.36,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#000000",
+     "bg": "#FFDB01",
+     "ratio": 15.38,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P07",
+    "foreground": "color/content/on-active",
+    "background": "color/surface-hover/active",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#F1CF00",
+     "ratio": 1.53,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#000000",
+     "bg": "#F1CF00",
+     "ratio": 13.66,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P07",
+    "foreground": "color/content/on-active",
+    "background": "color/surface-hover/active",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#2AD47F",
+     "ratio": 1.94,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#167043",
+     "ratio": 6.11,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P09",
+    "foreground": "color-perma/content/on-active",
+    "background": "color-perma/surface/active-hover",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#2AD47F",
+     "ratio": 1.94,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#167043",
+     "ratio": 6.11,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P10",
+    "foreground": "color/content/active",
+    "background": "color/surface/primary",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#0125FF",
+     "bg": "#FFFFFF",
+     "ratio": 7.74,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#5507DA",
+     "bg": "#FFFFFF",
+     "ratio": 8.64,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P10",
+    "foreground": "color/content/active",
+    "background": "color/surface/primary",
+    "kind": "text",
+    "ctx": "cp-dark",
+    "ctxLabel": "CP Dark",
+    "before": {
+     "fg": "#FFDB01",
+     "bg": "#22222A",
+     "ratio": 11.56,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#FFEC00",
+     "bg": "#22222A",
+     "ratio": 12.96,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P12",
+    "foreground": "color/content/on-selected",
+    "background": "color/surface-hover/selected",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#2AD47F",
+     "ratio": 1.94,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#167043",
+     "ratio": 6.11,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P13",
+    "foreground": "color/content/selected",
+    "background": "color/surface/primary",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#FFDB01",
+     "bg": "#FFFFFF",
+     "ratio": 1.36,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#5507DA",
+     "bg": "#FFFFFF",
+     "ratio": 8.64,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P13",
+    "foreground": "color/content/selected",
+    "background": "color/surface/primary",
+    "kind": "text",
+    "ctx": "cp-dark",
+    "ctxLabel": "CP Dark",
+    "before": {
+     "fg": "#FFDB01",
+     "bg": "#22222A",
+     "ratio": 11.56,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#FFEC00",
+     "bg": "#22222A",
+     "ratio": 12.96,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P17",
+    "foreground": "color/content/on-offer-badge",
+    "background": "color/surface/offer-badge",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#C8E651",
+     "ratio": 14.89,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#000000",
+     "bg": "#798B31",
+     "ratio": 5.55,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Lower, still passes"
+   },
+   {
+    "pair": "P18",
+    "foreground": "color/content/offer-badge",
+    "background": "color/surface/primary",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#C8E651",
+     "bg": "#FFFFFF",
+     "ratio": 1.41,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#566222",
+     "bg": "#FFFFFF",
+     "ratio": 6.63,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "ftn-dark",
+    "ctxLabel": "FTN Dark",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "cp-dark",
+    "ctxLabel": "CP Dark",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "cp-light",
+    "ctxLabel": "CP Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "psk-dark",
+    "ctxLabel": "PSK Dark",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "psk-light",
+    "ctxLabel": "PSK Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P23",
+    "foreground": "color/content/on-money",
+    "background": "color/meaning/money",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#000000",
+     "bg": "#0E7C1D",
+     "ratio": 3.91,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0E7C1D",
+     "ratio": 5.35,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P26",
+    "foreground": "color/content/on-positive",
+    "background": "color/meaning-hover/positive",
+    "kind": "text",
+    "ctx": "ftn-dark",
+    "ctxLabel": "FTN Dark",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#119522",
+     "ratio": 3.92,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0D741B",
+     "ratio": 5.94,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P26",
+    "foreground": "color/content/on-positive",
+    "background": "color/meaning-hover/positive",
+    "kind": "text",
+    "ctx": "cp-dark",
+    "ctxLabel": "CP Dark",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#119522",
+     "ratio": 3.92,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0D741B",
+     "ratio": 5.94,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P26",
+    "foreground": "color/content/on-positive",
+    "background": "color/meaning-hover/positive",
+    "kind": "text",
+    "ctx": "psk-dark",
+    "ctxLabel": "PSK Dark",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#119522",
+     "ratio": 3.92,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0D741B",
+     "ratio": 5.94,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P26",
+    "foreground": "color/content/on-positive",
+    "background": "color/meaning-hover/positive",
+    "kind": "text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#FFFFFF",
+     "bg": "#119522",
+     "ratio": 3.92,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#FFFFFF",
+     "bg": "#0D741B",
+     "ratio": 5.94,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P34",
+    "foreground": "color/content/primary",
+    "background": "color/surface/input",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#E3E3E9",
+     "ratio": 16.43,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#000000",
+     "bg": "#EBEBEF",
+     "ratio": 17.66,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P34",
+    "foreground": "color/content/primary",
+    "background": "color/surface/input",
+    "kind": "text",
+    "ctx": "cp-light",
+    "ctxLabel": "CP Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#E3E3E9",
+     "ratio": 16.43,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#000000",
+     "bg": "#EBEBEF",
+     "ratio": 17.66,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P34",
+    "foreground": "color/content/primary",
+    "background": "color/surface/input",
+    "kind": "text",
+    "ctx": "psk-light",
+    "ctxLabel": "PSK Light",
+    "before": {
+     "fg": "#000000",
+     "bg": "#E3E3E9",
+     "ratio": 16.43,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#000000",
+     "bg": "#EBEBEF",
+     "ratio": 17.66,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P38",
+    "foreground": "color/content/placeholder",
+    "background": "color/surface/input",
+    "kind": "text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#64647D",
+     "bg": "#E3E3E9",
+     "ratio": 4.48,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#64647D",
+     "bg": "#EBEBEF",
+     "ratio": 4.82,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P38",
+    "foreground": "color/content/placeholder",
+    "background": "color/surface/input",
+    "kind": "text",
+    "ctx": "cp-light",
+    "ctxLabel": "CP Light",
+    "before": {
+     "fg": "#64647D",
+     "bg": "#E3E3E9",
+     "ratio": 4.48,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#64647D",
+     "bg": "#EBEBEF",
+     "ratio": 4.82,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P38",
+    "foreground": "color/content/placeholder",
+    "background": "color/surface/input",
+    "kind": "text",
+    "ctx": "psk-light",
+    "ctxLabel": "PSK Light",
+    "before": {
+     "fg": "#64647D",
+     "bg": "#E3E3E9",
+     "ratio": 4.48,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#64647D",
+     "bg": "#EBEBEF",
+     "ratio": 4.82,
+     "status": "pass"
+    },
+    "requirement": 4.5,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P55",
+    "foreground": "color/border/selected",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#0125FF",
+     "bg": "#FFFFFF",
+     "ratio": 7.74,
+     "status": "pass"
+    },
+    "after": {
+     "fg": "#5507DA",
+     "bg": "#FFFFFF",
+     "ratio": 8.64,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Improved"
+   },
+   {
+    "pair": "P55",
+    "foreground": "color/border/selected",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "psk-dark",
+    "ctxLabel": "PSK Dark",
+    "before": {
+     "fg": "#1752BF",
+     "bg": "#22222A",
+     "ratio": 2.25,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#75A6FF",
+     "bg": "#22222A",
+     "ratio": 6.5,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P56",
+    "foreground": "color/border/brand",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#FFDB01",
+     "bg": "#FFFFFF",
+     "ratio": 1.36,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#5507DA",
+     "bg": "#FFFFFF",
+     "ratio": 8.64,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P56",
+    "foreground": "color/border/brand",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "psk-dark",
+    "ctxLabel": "PSK Dark",
+    "before": {
+     "fg": "#1752BF",
+     "bg": "#22222A",
+     "ratio": 2.25,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#75A6FF",
+     "bg": "#22222A",
+     "ratio": 6.5,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "ftn-dark",
+    "ctxLabel": "FTN Dark",
+    "before": {
+     "fg": "#363644",
+     "bg": "#22222A",
+     "ratio": 1.32,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#7F7F9C",
+     "bg": "#22222A",
+     "ratio": 4.07,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "ftn-light",
+    "ctxLabel": "FTN Light",
+    "before": {
+     "fg": "#B0B0C0",
+     "bg": "#FFFFFF",
+     "ratio": 2.13,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#8888A0",
+     "bg": "#FFFFFF",
+     "ratio": 3.45,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "cp-dark",
+    "ctxLabel": "CP Dark",
+    "before": {
+     "fg": "#363644",
+     "bg": "#22222A",
+     "ratio": 1.32,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#7F7F9C",
+     "bg": "#22222A",
+     "ratio": 4.07,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "cp-light",
+    "ctxLabel": "CP Light",
+    "before": {
+     "fg": "#B0B0C0",
+     "bg": "#FFFFFF",
+     "ratio": 2.13,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#8888A0",
+     "bg": "#FFFFFF",
+     "ratio": 3.45,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "psk-dark",
+    "ctxLabel": "PSK Dark",
+    "before": {
+     "fg": "#363644",
+     "bg": "#22222A",
+     "ratio": 1.32,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#7F7F9C",
+     "bg": "#22222A",
+     "ratio": 4.07,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "psk-light",
+    "ctxLabel": "PSK Light",
+    "before": {
+     "fg": "#B0B0C0",
+     "bg": "#FFFFFF",
+     "ratio": 2.13,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#8888A0",
+     "bg": "#FFFFFF",
+     "ratio": 3.45,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   },
+   {
+    "pair": "P58",
+    "foreground": "color/border/input",
+    "background": "color/surface/primary",
+    "kind": "non-text",
+    "ctx": "lobbet",
+    "ctxLabel": "LobBet",
+    "before": {
+     "fg": "#363644",
+     "bg": "#22222A",
+     "ratio": 1.32,
+     "status": "fail"
+    },
+    "after": {
+     "fg": "#7F7F9C",
+     "bg": "#22222A",
+     "ratio": 4.07,
+     "status": "pass"
+    },
+    "requirement": 3,
+    "outcome": "Fixed"
+   }
+  ]
+ },
+ "newPairs": [
+  {
+   "id": "P63",
+   "foreground": "color/content/on-safebet",
+   "background": "color/surface/safebet",
+   "kind": "text",
+   "pattern": "pass",
+   "patternLabel": "Passes everywhere",
+   "minRatio": 9.08,
+   "results": [
+    {
+     "ctx": "ftn-dark",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "ftn-light",
+     "ratio": 9.08,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-dark",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-light",
+     "ratio": 9.08,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-dark",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-light",
+     "ratio": 9.08,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "lobbet",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    }
+   ]
+  },
+  {
+   "id": "P64",
+   "foreground": "color/content/primary",
+   "background": "color/surface/safebet",
+   "kind": "text",
+   "pattern": "pass",
+   "patternLabel": "Passes everywhere",
+   "minRatio": 9.9,
+   "results": [
+    {
+     "ctx": "ftn-dark",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "ftn-light",
+     "ratio": 19.25,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-dark",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-light",
+     "ratio": 19.25,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-dark",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-light",
+     "ratio": 19.25,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "lobbet",
+     "ratio": 9.9,
+     "pass": true,
+     "estimates": null
+    }
+   ]
+  },
+  {
+   "id": "P65",
+   "foreground": "color/meaning/safebet",
+   "background": "color/surface/primary",
+   "kind": "text",
+   "pattern": "pass",
+   "patternLabel": "Passes everywhere",
+   "minRatio": 6.63,
+   "results": [
+    {
+     "ctx": "ftn-dark",
+     "ratio": 11.19,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "ftn-light",
+     "ratio": 6.63,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-dark",
+     "ratio": 11.19,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-light",
+     "ratio": 6.63,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-dark",
+     "ratio": 11.19,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-light",
+     "ratio": 6.63,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "lobbet",
+     "ratio": 11.19,
+     "pass": true,
+     "estimates": null
+    }
+   ]
+  },
+  {
+   "id": "P66",
+   "foreground": "color/meaning/safebet",
+   "background": "color/surface/safebet",
+   "kind": "text",
+   "pattern": "pass",
+   "patternLabel": "Passes everywhere",
+   "minRatio": 6.08,
+   "results": [
+    {
+     "ctx": "ftn-dark",
+     "ratio": 7.02,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "ftn-light",
+     "ratio": 6.08,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-dark",
+     "ratio": 7.02,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "cp-light",
+     "ratio": 6.08,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-dark",
+     "ratio": 7.02,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "psk-light",
+     "ratio": 6.08,
+     "pass": true,
+     "estimates": null
+    },
+    {
+     "ctx": "lobbet",
+     "ratio": 7.02,
+     "pass": true,
+     "estimates": null
+    }
+   ]
+  }
+ ],
+ "findings": {
+  "before": 27,
+  "after": 12,
+  "beforeBySeverity": {
+   "High": 13,
+   "Medium": 10,
+   "Low": 4
+  },
+  "afterBySeverity": {
+   "High": 4,
+   "Medium": 4,
+   "Low": 4
+  },
+  "resolved": [
+   {
+    "id": "SPA-003",
+    "key": "P06",
+    "title": "color/content/on-active on color/surface/active",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-004",
+    "key": "P13",
+    "title": "color/content/selected on color/surface/primary",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-006",
+    "key": "P07",
+    "title": "color/content/on-active on color/surface-hover/active",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-007",
+    "key": "P02",
+    "title": "color/content/on-brand on color/surface-hover/brand",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-008",
+    "key": "P09",
+    "title": "color-perma/content/on-active on color-perma/surface/active-hover",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-009",
+    "key": "P12",
+    "title": "color/content/on-selected on color/surface-hover/selected",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-010",
+    "key": "P23",
+    "title": "color/content/on-money on color/meaning/money",
+    "severity": "High",
+    "pattern": "Fails in every brand/theme"
+   },
+   {
+    "id": "SPA-011",
+    "key": "P26",
+    "title": "color/content/on-positive on color/meaning-hover/positive",
+    "severity": "High",
+    "pattern": "Fails in Dark only"
+   },
+   {
+    "id": "SPA-012",
+    "key": "P38",
+    "title": "color/content/placeholder on color/surface/input",
+    "severity": "High",
+    "pattern": "Fails in Light only"
+   },
+   {
+    "id": "SPA-014",
+    "key": "P04",
+    "title": "color/content/on-sub-header on color/surface/brand",
+    "severity": "Medium",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-017",
+    "key": "P58",
+    "title": "color/border/input on color/surface/primary",
+    "severity": "Medium",
+    "pattern": "Fails in every brand/theme"
+   },
+   {
+    "id": "SPA-018",
+    "key": "P56",
+    "title": "color/border/brand on color/surface/primary",
+    "severity": "Medium",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-021",
+    "key": "P55",
+    "title": "color/border/selected on color/surface/primary",
+    "severity": "Medium",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-022",
+    "key": "color/content/selected",
+    "title": "color/content/selected",
+    "severity": "Medium",
+    "pattern": "Cross-brand alias"
+   },
+   {
+    "id": "SPA-023",
+    "key": "color/content/active",
+    "title": "color/content/active",
+    "severity": "Medium",
+    "pattern": "Cross-brand alias"
+   }
+  ],
+  "remaining": [
+   {
+    "id": "SPA-001",
+    "key": "P43",
+    "title": "color/content/on-content-primary on color/content/primary",
+    "severity": "High",
+    "pattern": "Fails in every brand/theme"
+   },
+   {
+    "id": "SPA-002",
+    "key": "P45",
+    "title": "color/content/primary-inverted on color/surface/inverted-bw",
+    "severity": "High",
+    "pattern": "Fails in every brand/theme"
+   },
+   {
+    "id": "SPA-003",
+    "key": "P18",
+    "title": "color/content/offer-badge on color/surface/primary",
+    "severity": "High",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-004",
+    "key": "P44",
+    "title": "color/content/primary on color/surface/inverted-bw",
+    "severity": "High",
+    "pattern": "Reported issue investigation"
+   },
+   {
+    "id": "SPA-005",
+    "key": "P61",
+    "title": "color/surface/selected on color/surface/brand",
+    "severity": "Medium",
+    "pattern": "Fails in every brand/theme"
+   },
+   {
+    "id": "SPA-006",
+    "key": "P62",
+    "title": "color/surface/inverted-bw on color/surface/primary",
+    "severity": "Medium",
+    "pattern": "Fails in every brand/theme"
+   },
+   {
+    "id": "SPA-007",
+    "key": "P59",
+    "title": "color/meaning/live on color/surface/primary",
+    "severity": "Medium",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-008",
+    "key": "P60",
+    "title": "color/surface/inverted-bw on color/surface/brand",
+    "severity": "Medium",
+    "pattern": "Fails in specific brands"
+   },
+   {
+    "id": "SPA-009",
+    "key": "P50",
+    "title": "color/content/primary on color/overlay/tooltip-default",
+    "severity": "Low",
+    "pattern": "Context-dependent (estimates fail in some)"
+   },
+   {
+    "id": "SPA-010",
+    "key": "P54",
+    "title": "color/content/on-positive on color/overlay/positive",
+    "severity": "Low",
+    "pattern": "Context-dependent (estimates fail in some)"
+   },
+   {
+    "id": "SPA-011",
+    "key": "P53",
+    "title": "color/content/on-info on color/overlay/info",
+    "severity": "Low",
+    "pattern": "Context-dependent (estimates fail in some)"
+   },
+   {
+    "id": "SPA-012",
+    "key": "P52",
+    "title": "color/content/on-negative on color/overlay/error",
+    "severity": "Low",
+    "pattern": "Context-dependent (estimates fail in some)"
+   }
+  ],
+  "new": []
+ },
+ "extendedChecks": [
+  [
+   "content/active + selected FTN Light #5507DA on all 6 Light surfaces",
+   "n/a",
+   "min 7.27",
+   "4.5:1",
+   "No regression",
+   "background/base is the lowest"
+  ],
+  [
+   "content/active + selected CP Dark #FFEC00 on all 6 Dark surfaces",
+   "min 8.70",
+   "min 9.75",
+   "4.5:1",
+   "No regression",
+   "surface/action is the lowest"
+  ],
+  [
+   "border/selected + brand PSK Dark #75A6FF on 6 Dark surfaces",
+   "min 1.69",
+   "min 4.89",
+   "3:1",
+   "No regression",
+   "surface/action is the lowest"
+  ],
+  [
+   "border/input Dark on 6 Dark surfaces",
+   "min 1.00",
+   "min 3.06",
+   "3:1",
+   "No regression",
+   ""
+  ],
+  [
+   "border/input Light on surface/input (its own fill)",
+   "1.67",
+   "2.90",
+   "3:1",
+   "Residual",
+   "Improved but under 3:1; the outer edge on the page passes at 3.45"
+  ],
+  [
+   "surface/input fill vs white page (Light)",
+   "1.27",
+   "1.18",
+   "none",
+   "Improved",
+   "Lower, but not a requirement; the boundary is carried by border/input"
+  ],
+  [
+   "White text on palette/brand/psk-secondary",
+   "4.62",
+   "3.99",
+   "4.5:1",
+   "Risk",
+   "No library consumer; verify components before publishing"
+  ],
+  [
+   "White text on ftn-secondary / ftn-secondary-dark",
+   "7.74 / 13.05",
+   "8.64 / 16.10",
+   "4.5:1",
+   "Improved",
+   ""
+  ],
+  [
+   "#260C60 text on ftn-secondary-light",
+   "n/a",
+   "7.04",
+   "4.5:1",
+   "No regression",
+   "Was blue #1F3EFF; no library consumer"
+  ],
+  [
+   "LobBet hover vs default brand surface",
+   "n/a",
+   "1.34",
+   "none",
+   "No regression",
+   "Hover cue only, not a WCAG requirement"
+  ],
+  [
+   "on-offer-badge on surface/offer-badge, FTN Light",
+   "14.89",
+   "5.55",
+   "4.5:1",
+   "Lower, still passes",
+   "Fill moved from #C8E651 to lime/60"
+  ],
+  [
+   "surface/offer-badge fill vs page, FTN Light",
+   "1.41",
+   "3.18",
+   "3:1",
+   "Improved",
+   "The badge edge is now visible on white"
+  ],
+  [
+   "content/secondary placed on the FTN Light offer-badge fill",
+   "6.40",
+   "2.38",
+   "4.5:1",
+   "Risk",
+   "Not a pairing: badge text must use on-offer-badge (5.55)"
+  ],
+  [
+   "on-money placed directly on page surfaces (Light)",
+   "17.66 to 21",
+   "1.00 to 1.18",
+   "4.5:1",
+   "Risk",
+   "Not a pairing: on-money is white for the money fill (21 combinations)"
+  ],
+  [
+   "Black text on the darker LobBet / positive hovers",
+   "5.34 to 10.82",
+   "3.43 to 3.53",
+   "4.5:1",
+   "Risk",
+   "Not a pairing: these fills want white on-* text (8 combinations)"
+  ],
+  [
+   "SafeBet surface vs page",
+   "n/a",
+   "Dark 1.45 to 1.94, Light about 1.0",
+   "none",
+   "Residual",
+   "Opaque fill blends with the page; meaning/safebet as border carries the edge (5.57+)"
+  ]
+ ],
+ "onHold": [
+  {
+   "id": "FIX-18",
+   "title": "Live split (meaning/live vs live-indicator)",
+   "status": "On hold for team discussion (2026-10-16)",
+   "note": "Nothing created or rebound. Impact record: Working Log section 07 (Figma node 5519:3728)."
+  },
+  {
+   "id": "FIX-15",
+   "title": "Offer badge used as text",
+   "status": "Partly done",
+   "note": "FTN Light fixed (lime/30, 6.63). CP Dark 3.21 and PSK Dark 3.39 still fail; see V2.1 proposals PR-01."
+  },
+  {
+   "id": "FIX-12 / FIX-14",
+   "title": "on-content-primary retirement, status overlays",
+   "status": "Needs evidence",
+   "note": "Usage scan and component review first."
+  },
+  {
+   "id": "V2-03 / V2-05",
+   "title": "PSK Palatinate, LobBet brand surface",
+   "status": "Brand decision",
+   "note": "Carried over from the V2 proposal."
+  },
+  {
+   "id": "Publish",
+   "title": "Publish the NDS library",
+   "status": "Not done",
+   "note": "Outside this brief; after the checks above."
+  },
+  {
+   "id": "Risk",
+   "title": "psk-secondary white text 3.99",
+   "status": "Component check",
+   "note": "Before publishing."
+  },
+  {
+   "id": "OB",
+   "title": "FTN Dark offer-badge border and text still alias badge/green",
+   "status": "Optional tidy-up",
+   "note": "Same colour as lime/120; only the alias differs from the fill."
+  }
+ ],
+ "proposalIssues": {
+  "V2-01": {
+   "status": "Resolved",
+   "detail": "No semantic token resolves to Fortuna blue any more; FTN Light active, selected and borders use violet/40. The three marketing gradient styles (FTN Light/mk-ako-card, FTN Dark/mk-wc-ako-card, FTN Light/mk-cas-cs-card) moved from #0125FF to #5507DA, stops and alpha unchanged."
+  },
+  "V2-02": {
+   "status": "Resolved by decision",
+   "detail": "casa-primary kept at #D2252A (A04). The reason is now recorded in the variable description."
+  },
+  "V2-03": {
+   "status": "Open",
+   "detail": "psk-primary still #1752BF. Brand decision pending."
+  },
+  "V2-04": {
+   "status": "Resolved",
+   "detail": "psk-secondary is #FF0013. White text on it is 3.99: check components before publishing."
+  },
+  "V2-05": {
+   "status": "Open",
+   "detail": "lob-primary still #1B8751. Brand decision pending."
+  },
+  "V2-06": {
+   "status": "Partly resolved",
+   "detail": "Added: Casa Yellow, Electric Violet, Dark Violet (LOB Green and Mint already existed). Still missing: Warm Yellow #FFBD0B, Palatinate Blue #1726E0, Deep Blue #011471, Lime Green #D2F973, Light Green #CCF8E1, Coral Red #FF5353. Add only when a semantic role needs them."
+  },
+  "V2-07": {
+   "status": "Mitigated",
+   "detail": "No semantic token uses violet in a dark mode; FTN Dark keeps Fortuna Yellow. If violet is needed on dark, use violet/110 or lighter (ftn-secondary-light, violet/120, is 6.90 on #22222A)."
+  }
+ }
+}

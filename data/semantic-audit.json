@@ -1,6 +1,10 @@
 {
  "meta": {
-  "builtAt": "2026-10-15T14:36:45.590Z",
+  "version": {
+   "id": "v1",
+   "label": "V1 baseline"
+  },
+  "builtAt": "2026-10-16T16:34:27.184Z",
   "source": {
    "fileKey": "RKduL8UHSJyIMVyotTzSZS",
    "fileName": "NDS / Tokens / Variables library",

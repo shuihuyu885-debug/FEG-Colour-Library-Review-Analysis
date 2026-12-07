@@ -1,6 +1,6 @@
 # NDS Semantic Colour Pairing Audit
 
-Source: NDS / Tokens / Variables library (`RKduL8UHSJyIMVyotTzSZS`), variables exported 2026-10-15 13:46 UTC. Report built 2026-10-15 14:36 UTC.
+Source: NDS / Tokens / Variables library (`RKduL8UHSJyIMVyotTzSZS`), variables exported 2026-10-15 13:46 UTC. Report built 2026-10-16 16:34 UTC.
 Read-only audit. Nothing in Figma was changed. Findings are inputs for a design workshop, not decisions.
 
 ## Summary

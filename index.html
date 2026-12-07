@@ -11,7 +11,13 @@
 <body>
   <header class="app-header">
     <div class="brand">
-      <h1>NDS Colour Explorer</h1>
+      <div class="brand-row">
+        <h1>NDS Colour Explorer</h1>
+        <div class="seg data-version" role="group" aria-label="Library version">
+          <button type="button" data-version="v2" aria-pressed="false" title="Colour Foundation V2, implemented in Figma 2026-10-16, lime scale 2026-10-19 (245 colour variables)">V2 library</button>
+          <button type="button" data-version="v1" aria-pressed="false" title="Baseline before Colour Foundation V2, exported 2026-10-15 (213 colour variables)">V1 baseline</button>
+        </div>
+      </div>
       <p class="source" id="source-line">Loading data...</p>
     </div>
     <nav class="tabs" role="tablist" aria-label="Views">
@@ -19,6 +25,7 @@
       <button role="tab" id="tab-matrix" aria-controls="view-matrix" aria-selected="false" data-view="matrix">Brand × Theme Matrix</button>
       <button role="tab" id="tab-pairing" aria-controls="view-pairing" aria-selected="false" data-view="pairing">Colour Pairing Lab</button>
       <button role="tab" id="tab-semantic" aria-controls="view-semantic" aria-selected="false" data-view="semantic">Pairing Audit</button>
+      <button role="tab" id="tab-v2" aria-controls="view-v2" aria-selected="false" data-view="v2">Foundation V2</button>
       <button role="tab" id="tab-audit" aria-controls="view-audit" aria-selected="false" data-view="audit">Audit &amp; Decisions <span class="count-pill" id="audit-count">0</span></button>
     </nav>
     <div class="print-controls">
@@ -185,6 +192,12 @@
     <aside class="drawer" id="sa-detail" aria-label="Pairing detail" hidden></aside>
   </section>
 
+  <!-- View 6: Colour Foundation V2 (proposal) -->
+  <section class="view" id="view-v2" role="tabpanel" aria-labelledby="tab-v2" hidden>
+    <div class="main" id="v2-main"></div>
+    <aside class="drawer" id="v2-detail" aria-label="V2 detail" hidden></aside>
+  </section>
+
   <!-- View 4: Audit -->
   <section class="view" id="view-audit" role="tabpanel" aria-labelledby="tab-audit" hidden>
     <div class="main full">
@@ -256,9 +269,22 @@
 
   <aside id="discussion" class="discussion-panel" aria-label="Discussion" hidden></aside>
 
-  <script src="data/nds-colour-tokens.js"></script>
-  <script src="data/semantic-audit.js"></script>
+  <!-- Library version: V2 (data/v2/, default) or V1 baseline (data/). Chosen by ?data=v1|v2, then the last choice. -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search).get('data'), saved = null;
+      try { saved = localStorage.getItem('nds-colour-explorer.data-version.v1'); } catch (e) { /* storage unavailable */ }
+      var v = (q || saved) === 'v1' ? 'v1' : 'v2';
+      window.NDS_DATA_VERSION = v;
+      var dir = v === 'v1' ? 'data/' : 'data/v2/';
+      document.write('<script src="' + dir + 'nds-colour-tokens.js"><\/script><script src="' + dir + 'semantic-audit.js"><\/script>');
+    })();
+  </script>
+  <script src="data/v2/audit-diff.js"></script>
+  <script src="data/v2/proposals-impact.js"></script>
+  <script src="data/foundation-v2.js"></script>
   <script src="discussions.js"></script>
+  <script src="v2.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

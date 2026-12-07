@@ -30,11 +30,29 @@ python3 -m http.server 8000
 |---|---|
 | Figma file | NDS / Tokens / Variables library (`RKduL8UHSJyIMVyotTzSZS`) |
 | Collections | Base (1 mode), Theme (Dark, Light), Brand (FTN Dark, FTN Light, CP Light, CP Dark, PSK Light, PSK Dark, LobBet) |
-| Exported | 213 colour variables: Base 105, Theme 56, Brand 52 |
+| V2 library (default) | 245 colour variables: Base 134, Theme 56, Brand 55. Colour Foundation V2 as written to Figma and read back on 2026-10-16, plus the lime scale added on 2026-10-19 (fingerprint 3011441303). Not yet published. |
+| V1 baseline | 213 colour variables: Base 105, Theme 56, Brand 52. Export of 2026-10-15, before V2 (fingerprint 1353698042). |
 
-The export date and time appear in the dashboard header and in every printout.
+Switch between them with **V2 library / V1 baseline** in the header (or `?data=v1` / `?data=v2` in the URL). The choice is remembered in the browser. Every view (Explorer, Matrix, Pairing Lab, Pairing Audit) uses the selected version. The export date and time appear in the header and in every printout.
+
+## Colour Foundation V2
+
+The **Foundation V2** tab opens on **Implemented**, which compares V1 with the V2 library:
+- the change log (change IDs, approvals, reasons)
+- every changed mode value and every new variable, V1 vs V2, with swatches and aliases
+- the regression over the 434 shared checks (62 pairings × 7 modes): 34 fixed, 7 improved, 0 regressions; failing checks 90 → 56
+- the four new SafeBet pairings, audit findings 27 → 13, checks outside the audited pairings, and open / on-hold items
+
+**V2.1 proposals** lists what is left: each proposal for the remaining failing checks, prioritised by pairing strength (T1 Confirmed, T2 Strong, T3 Review, T4 unlinked), with the simulated cross-impact of the recommended option and the rejected options. Data: `data/v2/proposals-impact.js`, built by `node tools/v2/crossimpact.mjs` from `tools/v2/proposals.json`.
+
+The master change list for dev and PO (V1 to latest, one row per variable and mode) downloads from Implemented → Variable changes, or open `reports/v2/NDS_Colour_Changes_V1_to_Latest.csv`. Rebuild it with `node tools/v2/build-change-list.mjs`.
+
+The other sub-tabs keep the proposal that led to V2, for reference. What-if previews start from the V1 baseline, so they are available only when V1 is selected.
+
+The V2 audit report is `reports/v2/NDS_Semantic_Pairing_Audit_V2.md`. The Figma Working Log is on the "change log" page of the variables library.
 
 No legacy Sportsbook tokens and no GitHub snapshots are used.
+
 
 ## Files
 
@@ -49,7 +67,11 @@ No legacy Sportsbook tokens and no GitHub snapshots are used.
 | `data/nds-colour-tokens.json` | **Complete exported token data**: the raw export plus resolved values, alias chains, "aliased by" lists and resolution rules. |
 | `data/nds-colour-tokens.js` | The same data as a script, so `index.html` works from disk. |
 | `tools/figma-plugin/` | Read-only Figma development plugin that produces the raw export. |
-| `tools/build-data.mjs` | Resolves aliases and writes the two data files (Node 18+, no dependencies). |
+| `tools/build-data.mjs` | Resolves aliases and writes the two data files (Node 18+, no dependencies). `--dir data/v2` builds V2. Supports Figma alias-with-opacity values. |
+| `data/v2/` | V2 library: raw read-back, resolved tokens, `semantic-pairs.json` (V1 pairings + SafeBet), audit, and `audit-diff.json`/`.js` (V1 vs V2). |
+| `data/snapshots/` | BEFORE and AFTER snapshots of the Figma variables for 2026-10-16 (rollback reference). |
+| `tools/v2/after-snapshot.mjs` | Rebuilds the AFTER snapshot from BEFORE plus the logged V2 changes and prints per-variable hashes to check against Figma. |
+| `tools/v2/changelog.json`, `tools/v2/build-diff.mjs` | Change IDs and reasons; builds the V1 vs V2 comparison. |
 
 ## The four views
 
@@ -235,11 +257,15 @@ In the current export, all 1,337 resolved values resolved.
    - Run **NDS Colour Export**.
    - Copy the JSON from the window into `data/figma-variables-raw.json`.
    - The plugin only reads variables. It has no network access.
-2. **Build.**
+2. **Build.** For the V2 library put the export in `data/v2/figma-variables-raw.json` (keep its `version` field), then:
    ```sh
-   node tools/build-data.mjs
+   node tools/build-data.mjs --dir data/v2
+   node tools/build-audit.mjs --dir data/v2
+   node tools/v2/build-diff.mjs
+   node tools/v2/build-change-list.mjs
+   node tools/v2/crossimpact.mjs
    ```
-   This must end with `All values resolved.`
+   `build-data` must end with `All values resolved.` and `build-diff` must report `0 unexpected`. Without `--dir`, the commands rebuild the V1 baseline in `data/`.
 3. **Reload** `index.html`.
 
 Audit notes are kept in the browser, so they survive data updates.

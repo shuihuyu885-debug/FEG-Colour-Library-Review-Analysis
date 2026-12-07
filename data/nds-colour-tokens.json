@@ -1,6 +1,10 @@
 {
  "meta": {
   "title": "NDS Foundation Colour Tokens",
+  "version": {
+   "id": "v1",
+   "label": "V1 baseline"
+  },
   "source": {
    "fileKey": "RKduL8UHSJyIMVyotTzSZS",
    "fileName": "NDS / Tokens / Variables library",
@@ -8,7 +12,7 @@
   },
   "exportedAt": "2026-10-15T13:46:27.906Z",
   "exporter": "tools/figma-plugin (Figma Plugin API, read-only)",
-  "builtAt": "2026-10-15T13:51:52.650Z",
+  "builtAt": "2026-10-16T16:34:27.131Z",
   "collections": [
    {
     "id": "VariableCollectionId:1:2",

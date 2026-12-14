@@ -1803,7 +1803,7 @@
   "Reason / note": "Not mapped. The mapper replaces production fortuna.css, so without a pass-through this variable becomes undefined (transparent). Keep the production value until a mapping is decided.",
   "Evidence": "Reproduced (UDS reports #1, #2)",
   "Owner": "UDS mapper",
-  "Scoped override (3 Dec)": "L-1: Login dialog, for example the locked-account icon (production value is EMPTY in CP and PSK Dark): use color/content/tertiary (Dark #B0B0C0, Light #64647D) (Both themes, all brands)"
+  "Scoped override (3 Dec)": "L-1: Login dialog, for example the locked-account icon (production value is EMPTY in CP and PSK Dark): use color/content/secondary (Dark #DFDFE6, Light #47475C), as in Figma (PA-16923) (Both themes, all brands)"
  },
  {
   "Ref": "M-6",

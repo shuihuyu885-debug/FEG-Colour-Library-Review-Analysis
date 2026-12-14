@@ -113,7 +113,7 @@ for line in (S / 'COVERAGE.md').read_text().split('\n'):
     if m:
         cov.append({'rule': m.group(1), 'covered': m.group(2), 'owner': m.group(3)})
 
-IMG = HOME / '03_12_2026_fortuna_uds_v2_fix_package/04_comparisons'
+IMG = HOME / 'UDS-Colour-Migration-Handoff-v2/04_comparisons'
 dst = OUT / 'migration-v3/img'
 if dst.exists():
     shutil.rmtree(dst)
@@ -133,6 +133,8 @@ CAP = {
  'light-tab-badge-r3-08': ('M-7', 'Betslip tab count badge, FTN Light'),
  'betslip-icon-r3-10': ('B-1', 'Active betslip tab icon, FTN Light'),
  'cmp-brands': ('M-4', 'Offer badges and brand switch: FTN, CP, PSK'),
+ 'PA-16924-reset-password-fixed-vs-token': ('L-6', 'Reset password: fixed Figma colours vs tokens'),
+ 'R3-35-36-login-links-lock-illustration-compare': ('L-3', 'Login dialog: error links, lock icon and e-mail illustration (3.44 vs 3.45)'),
 }
 imgs = []
 for f in sorted(IMG.glob('*.png')):
@@ -142,7 +144,7 @@ for f in sorted(IMG.glob('*.png')):
 
 from collections import Counter
 data = {
-    'meta': {'date': '2026-12-03', 'extension': '3.44.0', 'library': '2416477373548507558 (31 Oct 2026)',
+    'meta': {'date': '2026-12-03', 'extension': '3.46.0', 'library': '2416477373548507558 (31 Oct 2026)',
              'base': 'October Final mapping table (11 Oct 2026) and CDN uds-mapper 1dc73a7a75e7',
              'repo': 'https://github.com/shuihuyu885-debug/UDS-Colour-Migration-Handoff-v2'},
     'counts': dict(Counter(r['action'] for r in rows)),

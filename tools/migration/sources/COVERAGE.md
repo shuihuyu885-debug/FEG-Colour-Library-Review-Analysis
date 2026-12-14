@@ -1,8 +1,8 @@
 # Coverage: extension rules and the fix list
 
-Every rule in the Theme Preview extension (v3.44.0, `build/build.py`) and where it is covered in `02_DEV-FIXES.md`. Rules marked "Extension mechanics" make the preview work (selectors, brand switch, diagnostic) and need no development work. "Proposal only" rules are not in the shipped extension. R3-21 and R3-22 were tried and removed (see the extension's change history).
+Every rule in the Theme Preview extension (v3.46.0, `build/build.py`) and where it is covered in `02_DEV-FIXES.md`. Rules marked "Extension mechanics" make the preview work (selectors, brand switch, diagnostic) and need no development work. "Proposal only" rules are not in the shipped extension. R3-21 and R3-22 were tried and removed (see the extension's change history).
 
-Checked automatically on 3 Dec 2026: 42 rule IDs, all mapped (42 of 42), and every referenced item exists in DEV-FIXES.
+Checked automatically on 3 Dec 2026: 45 rule IDs, all mapped (45 of 45), and every referenced item exists in DEV-FIXES.
 
 | Extension rule | Covered by | Owner |
 |---|---|---|
@@ -44,7 +44,10 @@ Checked automatically on 3 Dec 2026: 42 rule IDs, all mapped (42 of 42), and eve
 | R3-28 | S-1 | Swipe & Bet |
 | R3-29 | U-2 | User profile |
 | R3-30 | Q-1 | MatchMaster |
-| R3-31 | L-1 | Login dialog |
+| R3-31 | L-1 (content/secondary from 3.45.0, PA-16923) | Login dialog |
 | R3-32 | M-13 | Mapper |
 | R3-33 | M-14 | Mooncake |
 | R3-34 | L-2 | Login dialog |
+| R3-35 | L-3 (PA-16922) | Login dialog |
+| R3-36 | I-1 (PA-16924), preview of the patched illustration | Icon assets |
+| R3-37 | L-6 (PA-16924), preview: Reset password "Send link via" row on tokens | Login dialog |

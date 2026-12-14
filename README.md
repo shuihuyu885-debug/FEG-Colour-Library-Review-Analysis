@@ -65,7 +65,7 @@ The **Migration v3** tab shows the UDS colour migration as handed off on 3 Dec 2
 | Scoped overrides | The 22 places where the global mapping stays but a component uses another token |
 | Fix list | All items of `DEV-FIXES.md`, filterable by owner |
 | Comparisons | Before and after images from the handoff |
-| Coverage | Every rule in the preview extension v3.44.0 and the fix-list item that covers it |
+| Coverage | Every rule in the preview extension v3.46.0 and the fix-list item that covers it |
 
 The tab is read-only. Its data is `data/migration-v3.js`, built from copies of the inputs in `tools/migration/sources/`:
 
@@ -73,7 +73,7 @@ The tab is read-only. Its data is `data/migration-v3.js`, built from copies of t
 python3 tools/migration/build-migration.py
 ```
 
-The inputs are the v3 mapping rows (`mapping-v2-rows-2026-12-03.json`), the NDS token files of the preview extension v3.44.0 (library 2416477373548507558, 31 Oct 2026), the production Mooncake files (checked against the mapping table: 293 of 293 Fortuna values match), and `DEV-FIXES.md` and `COVERAGE.md` from the handoff repo `UDS-Colour-Migration-Handoff-v2`.
+The inputs are the v3 mapping rows (`mapping-v2-rows-2026-12-03.json`), the NDS token files of the preview extension v3.46.0 (library 2416477373548507558, 31 Oct 2026), the production Mooncake files (checked against the mapping table: 293 of 293 Fortuna values match), and `DEV-FIXES.md` and `COVERAGE.md` from the handoff repo `UDS-Colour-Migration-Handoff-v2`.
 
 ## Files
 

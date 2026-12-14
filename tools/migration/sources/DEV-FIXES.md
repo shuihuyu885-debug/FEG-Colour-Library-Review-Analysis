@@ -1,6 +1,6 @@
 # UDS colour migration: fixes for development
 
-**Extension version:** 3.44.0
+**Extension version:** 3.46.0
 
 **Scope:** the issues found while testing the October colour mapper with the Theme Preview extension, for Fortuna, Casa and PSK, in Dark and Light. Every item can be previewed with the extension in **Round 3** mode, which applies the fix on top of production, so the result can be checked before code changes.
 
@@ -30,7 +30,8 @@
 | User profile (`user-profile` MFE) | U-1 and U-2 |
 | Swipe & Bet (`swipe-and-bet` MFE) | S-1 |
 | MatchMaster (`match-master` MFE) | Q-1 |
-| Login dialog (`login-dialog-2` MFE) | L-1 and L-2 |
+| Login dialog (`login-dialog-2` MFE) | L-1 to L-6 |
+| Icon assets (`cic-icons`, icon API) | I-1 and I-2 |
 
 ---
 
@@ -50,7 +51,7 @@ The mapper replaces production `mooncake-styles/css/<brand>.css` and points lega
 | M-8 | `--color-surface-mk-surface-offer-card-badge`, `--color-content-mk-content-offer-card-badge`, `--color-content-mk-content-offer-card-badge-active`, `--color-border-mk-border-offer-badge` | undefined (these names are not in Figma or in the www token build) | Alias them to `--color-surface-offer-badge`, `--color-content-offer-badge`, `--color-content-on-offer-badge`, `--color-border-offer-badge` | Any component using these names shows its offer badge as plain text with no border. See also T-3. | Precaution |
 | M-9 | `--border-alpha-white-10/20`, `--border-brand_hover`, `--background-ako-bottom`, `--background-ako-hub-bottom`, `--community-hover`, `--primary-70` | partly unmapped | `color/border/alpha-10` and `-20`; `surface-hover/brand`; `surface/secondary`; `surface/secondary`; `surface-hover/panel`; `rgb(var(--color-surface-primary) / 0.7)` | These are still used by components (time badge, outcome button hover, AKO cards, glassmorphic dialog footer). | Reproduced |
 | M-10 | Mapper selector | `.fortuna, .psk, .cp` (specificity 0,1,0) | Declare on theme roots with specificity higher than production's `.<brand>.theme-dark` (0,2,0) | The October extension raised the specificity at injection time. The production mapper needs the same, or its values lose to the production brand block. | Noted in the October extension's code |
-| M-13 | `--color-primary` when used as text: `.text-color-primary`, `.f-text-color-primary`, and the `hover:` and `visited:` variants | `rgb(var(--color-surface-brand))` for both fills and text. As link text this is 1.23:1 in FTN Light, 3.04:1 in CP Dark and 2.25:1 in PSK Dark | Keep `--color-primary` as `surface/brand` for fills. Colour the text utilities with `rgb(var(--color-content-active))`. FTN Dark, CP Light and PSK Light keep the same colour. | Legacy `--color-primary` is a brand fill colour, also used for link text (for example across my-account). Legacy CP and PSK Dark declared it empty, so the links were white there. | Confirmed (production CSS and reports) |
+| M-13 | `--color-primary` when used as text: `.text-color-primary`, `.f-text-color-primary`, and the `hover:` and `visited:` variants | `rgb(var(--color-surface-brand))` for both fills and text. As link text this is 1.23:1 in FTN Light, 3.04:1 in CP Dark and 2.25:1 in PSK Dark | Keep `--color-primary` as `surface/brand` for fills. Colour the text utilities with `rgb(var(--color-content-active))`. FTN Dark, CP Light and PSK Light keep the same colour. Scope (PA-16921): MyAccount 2FA activation and deactivation, personal settings link, Google linking ("Ajutor", "Najdete zde"), PSK self-exclusion text and the CZ time-out link "zde" (check that these also use `text-color-primary`). Put the link element and its colour on the words that carry the URL ("Setări date personale", "stranici osobne postavke"): this is a markup and translation change. | Legacy `--color-primary` is a brand fill colour, also used for link text (for example across my-account). Legacy CP and PSK Dark declared it empty, so the links were white there. | Confirmed (production CSS and reports). Jira PA-16921. |
 | M-15 | Positive green used as text: `.text-positive`, `.text-meaning-positive`, `.f-text-positive` | `meaning/positive` as a text colour, 2.94:1 on Dark surfaces | Dark: text `rgb(var(--color-content-money))` (#35E94D). Surfaces and fills keep `meaning/positive`. | `meaning/positive` is a fill token; as text it fails contrast in Dark. In the extension since Round 2 (R2-I01). | Confirmed |
 
 
@@ -150,8 +151,23 @@ These components hard-code colours, so no token change reaches them. The Round 3
 
 | ID | Where | Today | Change to | Evidence |
 |---|---|---|---|---|
-| L-1 | Locked-account screen (`TwoFactorAuthenticationLock`): icon `ic_lock-x_line` with `text-color-secondary-text` (`var(--color-secondary-text)`), and any other element in the dialog using that class | The legacy variable is not mapped. Production Mooncake declares it **empty** in Casa and PSK Dark, so the icon falls back to black on the dark dialog. Fortuna uses #ABABAD. **Legacy bug, not caused by the migration.** | Use the NDS token: `rgb(var(--color-content-tertiary))` (Dark #B0B0C0, Light #64647D), all brands. | Confirmed (production CSS) |
-| L-2 | SMS resend line on the 2FA and phone verification screens ("SMS stále nedorazila? Odeslat znovu", "SMS-ul nu a ajuns?…", "SMS poruka nije stigla? Pošalji ponovno") | On the test environment the **whole line** uses the brand fill colour (FTN Light yellow on white, CP Dark red, PSK Dark blue #1752BF, about 2.3:1), the `--color-primary` pattern (see M-13) | Keep the production design: the line `rgb(var(--color-content-secondary))`, the link `.resend-link` `rgb(var(--color-content-active))`. Do not use `--color-primary` / `surface-brand` for text. All brands, both themes. | Reported (test environment, 3 brands) |
+| L-1 | Locked-account screen (`TwoFactorAuthenticationLock`): icon `ic_lock-x_line` with `text-color-secondary-text` (`var(--color-secondary-text)`), and any other element in the dialog using that class | The legacy variable is not mapped. Production Mooncake declares it **empty** in Casa and PSK Dark, so the icon falls back to black on the dark dialog. Fortuna uses #ABABAD. **Legacy bug, not caused by the migration.** | Use the NDS token `rgb(var(--color-content-secondary))` as in Figma (Dark #DFDFE6, Light #47475C), all brands. Jira PA-16923. | Confirmed (production CSS) |
+| L-2 | SMS resend line on the 2FA and phone verification screens ("SMS stále nedorazila? Odeslat znovu", "SMS-ul nu a ajuns?…", "SMS poruka nije stigla? Pošalji ponovno") | On the test environment the **whole line** uses the brand fill colour (FTN Light yellow on white, CP Dark red, PSK Dark blue #1752BF, about 2.3:1), the `--color-primary` pattern (see M-13) | Keep the production design: the line `rgb(var(--color-content-secondary))`, the link `.resend-link` `rgb(var(--color-content-active))`. Do not use `--color-primary` / `surface-brand` for text. All brands, both themes. | Reported (test environment, 3 brands). Jira PA-16921, PA-16922. |
+| L-3 | Links inside login dialog error messages: `.login-dialog-wrapper .error-box a` (`color: var(--favorite)`) | `meaning/favorite` is #FFDB01 on every brand and theme, so these links are Fortuna yellow on CASA and PSK, and yellow on white in Light | `rgb(var(--color-content-active))`, like the other dialog links (live chat, chat support). No hard-coded or borrowed colour. Jira PA-16922. | Confirmed (production CSS) |
+| L-4 | Locked-account text (`TwoFactorAuthenticationLock`, key `common.core.login.twofactorauth.account_locked_reason`) | The text keeps the placeholder `{0}` ("…blocat pentru {0} minut…"): the component calls `$t(key)` without arguments | Pass the number of minutes to the translation, on all brands. Not a colour fix. Jira PA-16923. | Confirmed (production code) |
+| L-5 | 2FA resend, error code 105 ("SMS already sent, try again in 20 sec.") | The code shows the info card (TIP) and also sets `smsInvalid`, which shows the same message as a red error box under the input | For 105 show only the info message style (do not set `smsInvalid`), as in Figma "Info message: resend not ready", all brands and themes. Not a colour fix. Jira PA-16923. | Likely cause (production code) |
+| L-6 | Reset password, "Send link via" row (`forgot-password-init__channel-row`): label, selected value ("e-mail") and dropdown arrow | The Figma frame uses fixed colours: label #D0D0D2, value and arrow #FFFFFF. In Light these are 1.54:1 and 1.00:1 (invisible). Production code already uses tokens: label `content/secondary`, value `content/primary`, arrow `content/secondary`. | **Figma:** bind the label and arrow to `color/content/secondary` and the value to `color/content/primary` (Dark looks the same; Light becomes #47475C at 9.04:1 and #000000 at 21:1). **Code:** keep the token implementation; do not copy the fixed values from the old frame. Check the test build. Neutral tokens, so all brands look the same. The dialog follows the site theme, so it must work in Light. Jira PA-16924. | Confirmed (production CSS and Figma values) |
+
+---
+
+## Icon assets (`cic-icons`, icon API)
+
+These are image files served by the icon API (`https://api.<brand domain>/offer/icon/api/v1_0/icons/cic-icons/<id>-<dark|light>`). They are fixed in the Figma source and re-exported, not in CSS.
+
+| ID | Where | Today | Change to | Evidence |
+|---|---|---|---|---|
+| I-1 | "E-mail sent" illustration `cic_mail_sent` (Forgotten password), CASA and PSK, dark and light | The four text lines on the letter are `fill="white"` on the white letter, so they are invisible (Fortuna has `fill="black"`) | Re-export the CASA and PSK files with the text lines as on Fortuna. The extension previews this with patched copies. Jira PA-16924. | Confirmed (asset files) |
+| I-2 | "Password changed" shield illustration, PSK | Reported to use a different navy than PSK primary blue | Use the PSK brand colour (`surface/brand` #1752BF) in the asset. The asset ID is not known yet: run the diagnostic on the illustration to get it. Jira PA-16924. | Reported, to verify |
 
 ---
 
